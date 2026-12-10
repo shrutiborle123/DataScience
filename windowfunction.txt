@@ -1,0 +1,12 @@
+window function
+1.aggregation function
+
+2.ranking --a) row_number(imp)
+b)rank()(imp) 
+c) Dense_ranking(imp) 
+d)NTILE
+
+3.Value --a)lead b)lag c)First_value d)last_value
+
+
+Q.1) WHAT IS SEQUENCE QUERY RUNNING
