@@ -1,0 +1,1021 @@
+First_Name,Last_Name,Age,Dept_Region,Status,Join_Date,Salary,Phone,score,Remote_Work,Age_status,Bonus,Total_Salary
+Bob,Davis,25,DevOps-California,Active,2021-04-02,59767.65,-1651623197,Average,1,Junior,14941.9125,74709.5625
+Bob,Brown,32,Finance-Texas,Active,2020-07-10,65304.66,-1898471390,Excellent,1,Junior,16326.165,81630.82500000001
+Alice,Jones,32,Admin-Nevada,Pending,2023-12-07,88145.9,-5596363211,Good,1,Junior,22036.475,110182.375
+Eva,Davis,25,Admin-Nevada,Inactive,2021-11-27,69450.99,-3476490784,Good,1,Junior,17362.7475,86813.7375
+Frank,Williams,25,Cloud Tech-Florida,Active,2022-01-05,109324.61,-1586734256,Poor,0,Junior,27331.1525,136655.7625
+Alice,Garcia,40,Sales-Texas,Inactive,2020-06-10,88642.84,-5409003485,Good,0,Senior,22160.71,110803.54999999999
+Frank,Jones,32,Admin-Nevada,Active,2020-04-03,96288.43,-4518376063,Good,0,Junior,24072.1075,120360.53749999999
+Bob,Jones,30,Cloud Tech-Florida,Inactive,2022-07-17,94497.91,-4134327559,Average,1,Junior,23624.4775,118122.38750000001
+Frank,Davis,35,Admin-Nevada,Inactive,2023-12-08,115565.82,-4177656123,Excellent,1,Senior,28891.455,144457.27500000002
+Charlie,Johnson,32,DevOps-New York,Active,2022-08-04,76561.88,-8156985699,Excellent,1,Junior,19140.47,95702.35
+David,Williams,35,Cloud Tech-New York,Active,2024-07-06,72081.71,-2720634590,Average,0,Senior,18020.4275,90102.13750000001
+David,Davis,32,DevOps-California,Active,2023-09-04,84946.19,-1238296576,Poor,1,Junior,21236.5475,106182.7375
+Heidi,Williams,30,HR-New York,Active,2024-03-05,89295.77,-2429543164,Excellent,0,Junior,22323.9425,111619.71250000001
+Grace,Williams,32,Finance-California,Active,2020-10-10,85666.84,-2669300892,Good,0,Junior,21416.71,107083.54999999999
+Alice,Garcia,25,Admin-Nevada,Active,2024-06-10,97633.68,-1734206968,Excellent,1,Junior,24408.42,122042.09999999999
+Grace,Jones,40,Sales-Florida,Pending,2021-05-29,117975.49,-4215291085,Good,1,Senior,29493.8725,147469.36250000002
+Alice,Brown,25,DevOps-Illinois,Inactive,2024-04-23,94867.33,-7713334475,Poor,0,Junior,23716.8325,118584.1625
+Grace,Garcia,30,Finance-Texas,Pending,2024-11-28,100377.65,-2639343625,Average,1,Junior,25094.4125,125472.0625
+Charlie,Garcia,32,Cloud Tech-Nevada,Inactive,2024-09-19,94726.46,-2044397358,Excellent,0,Junior,23681.615,118408.07500000001
+Charlie,Williams,35,Admin-Illinois,Pending,2020-01-02,91926.12,-7107256365,Average,1,Senior,22981.53,114907.65
+Bob,Miller,35,HR-New York,Active,2021-05-08,111460.67,-9411800536,Excellent,1,Senior,27865.1675,139325.8375
+Bob,Jones,40,Cloud Tech-Illinois,Active,2020-09-19,96182.56,-5990048963,Good,0,Senior,24045.64,120228.2
+Charlie,Johnson,35,Sales-Illinois,Inactive,2021-03-09,115023.94,-6528092427,Average,1,Senior,28755.985,143779.925
+David,Garcia,35,Finance-Nevada,Pending,2022-02-03,80667.01,-7572158623,Excellent,0,Senior,20166.7525,100833.7625
+Bob,Brown,30,Admin-Texas,Inactive,2020-02-13,91181.61,-1502745643,Good,1,Junior,22795.4025,113977.0125
+David,Miller,25,Cloud Tech-Nevada,Pending,2020-04-30,66025.92,-9485625727,Average,0,Junior,16506.48,82532.4
+Frank,Miller,25,Sales-New York,Inactive,2023-10-02,83979.01,-7032032073,Average,0,Junior,20994.7525,104973.7625
+Heidi,Johnson,30,Finance-Florida,Active,2020-07-12,56785.16,-2761707586,Excellent,1,Junior,14196.29,70981.45000000001
+Grace,Garcia,40,Finance-Nevada,Active,2023-10-11,95741.88,-7712151341,Excellent,0,Senior,23935.47,119677.35
+Alice,Brown,40,DevOps-California,Active,2021-05-24,63411.31,-2849939088,Excellent,1,Senior,15852.8275,79264.1375
+Charlie,Jones,40,Admin-California,Inactive,2021-05-26,111214.02,-2613715040,Good,1,Senior,27803.505,139017.525
+Bob,Smith,25,DevOps-Illinois,Active,2020-07-10,114845.69,-6591520176,Excellent,1,Junior,28711.4225,143557.1125
+Charlie,Brown,40,Finance-Florida,Active,2024-11-05,78072.82,-7490509758,Average,0,Senior,19518.205,97591.02500000001
+Grace,Johnson,25,Finance-California,Inactive,2021-08-07,79610.52,-2304501895,Average,0,Junior,19902.63,99513.15000000001
+Heidi,Miller,30,Admin-California,Active,2020-04-29,90542.62,-1642361031,Excellent,1,Junior,22635.655,113178.275
+Frank,Jones,25,Cloud Tech-Illinois,Inactive,2022-10-26,114357.1,-6642147648,Excellent,1,Junior,28589.275,142946.375
+Alice,Brown,32,Cloud Tech-New York,Active,2023-05-03,54757.26,-2515837766,Poor,0,Junior,13689.315,68446.575
+Grace,Smith,25,Sales-New York,Pending,2023-05-02,52781.92,-4996165925,Average,1,Junior,13195.48,65977.4
+Frank,Smith,35,Admin-Nevada,Pending,2021-10-05,66708.02,-6108573277,Good,1,Senior,16677.005,83385.02500000001
+Eva,Williams,40,HR-Texas,Active,2022-07-27,93481.15,-8147617421,Poor,0,Senior,23370.2875,116851.4375
+Bob,Williams,25,Sales-New York,Pending,2021-06-27,59271.96,-4386490809,Excellent,1,Junior,14817.99,74089.95
+Bob,Davis,30,HR-California,Active,2022-06-16,108362.15,-8186617944,Excellent,0,Junior,27090.5375,135452.6875
+Alice,Johnson,32,HR-Nevada,Active,2024-12-03,59400.38,-4918017225,Average,1,Junior,14850.095,74250.47499999999
+Bob,Garcia,32,Admin-California,Inactive,2023-05-23,64744.08,-164597793,Excellent,0,Junior,16186.02,80930.1
+Eva,Brown,32,Finance-California,Active,2020-07-08,94399.91,-5232194167,Good,1,Junior,23599.9775,117999.88750000001
+Alice,Brown,25,HR-New York,Pending,2021-06-20,61310.74,-61027768,Average,1,Junior,15327.685,76638.425
+Grace,Garcia,32,Cloud Tech-Texas,Active,2024-12-13,98371.37,-7499564121,Excellent,0,Junior,24592.8425,122964.2125
+Alice,Davis,35,Sales-Illinois,Active,2022-05-30,58921.19,-310303722,Average,1,Senior,14730.2975,73651.4875
+Alice,Miller,35,Admin-Nevada,Active,2023-09-27,57195.55,-6831472759,Excellent,0,Senior,14298.8875,71494.4375
+Grace,Miller,32,DevOps-New York,Active,2024-11-05,61375.12,-1227770792,Excellent,1,Junior,15343.78,76718.90000000001
+Charlie,Davis,40,Cloud Tech-New York,Pending,2021-11-11,104767.05,-3496050165,Excellent,0,Senior,26191.7625,130958.8125
+David,Miller,35,Admin-Nevada,Active,2022-02-22,111051.67,-7998407677,Good,0,Senior,27762.9175,138814.5875
+David,Williams,30,Finance-California,Inactive,2024-08-07,105674.18,-9973080694,Good,0,Junior,26418.545,132092.72499999998
+Alice,Brown,30,Finance-California,Inactive,2024-11-05,54859.45,-8146717956,Average,0,Junior,13714.8625,68574.3125
+Frank,Davis,32,Finance-Nevada,Pending,2021-11-09,115746.6,-6024375737,Excellent,1,Junior,28936.65,144683.25
+Eva,Brown,30,Sales-California,Active,2020-08-10,91759.99,-3959724664,Excellent,1,Junior,22939.9975,114699.9875
+Frank,Garcia,40,Sales-Illinois,Active,2022-02-27,112965.33,-7293417222,Good,0,Senior,28241.3325,141206.6625
+Alice,Smith,40,Cloud Tech-Illinois,Pending,2023-11-07,100360.1,-2971674337,Excellent,0,Senior,25090.025,125450.125
+David,Williams,35,Finance-Texas,Pending,2021-11-07,93620.88,-54522800,Good,0,Senior,23405.22,117026.1
+Bob,Jones,35,Sales-California,Pending,2022-04-16,72832.8,-5619318373,Excellent,1,Senior,18208.2,91041.0
+Charlie,Williams,30,Finance-Nevada,Inactive,2023-10-19,102369.42,-5508428909,Average,1,Junior,25592.355,127961.775
+Eva,Davis,40,Sales-Texas,Inactive,2021-08-10,64712.79,-7711991807,Excellent,1,Senior,16178.1975,80890.9875
+Frank,Jones,40,Finance-Florida,Pending,2021-03-13,85782.18,-1213524786,Excellent,1,Senior,21445.545,107227.72499999999
+Charlie,Smith,25,HR-Illinois,Pending,2023-07-20,93348.26,-1255213759,Poor,0,Junior,23337.065,116685.325
+David,Davis,35,Admin-New York,Active,2020-02-20,53234.96,-3754821455,Good,0,Senior,13308.74,66543.7
+Bob,Johnson,40,Finance-Nevada,Pending,2021-02-02,100284.21,-5328632665,Excellent,0,Senior,25071.0525,125355.26250000001
+Grace,Brown,30,Admin-Nevada,Pending,2020-01-12,112486.19,-7850720810,Excellent,1,Junior,28121.5475,140607.7375
+Bob,Smith,40,Admin-New York,Pending,2022-11-26,82518.49,-5562606028,Poor,1,Senior,20629.6225,103148.1125
+Bob,Brown,40,Admin-Florida,Pending,2022-12-23,119152.47,-846684549,Poor,1,Senior,29788.1175,148940.5875
+Heidi,Miller,32,DevOps-Illinois,Inactive,2024-08-28,113479.83,-4892673898,Good,0,Junior,28369.9575,141849.7875
+Charlie,Johnson,40,Finance-California,Active,2024-09-16,94636.3,-7563410855,Poor,0,Senior,23659.075,118295.375
+Heidi,Johnson,30,HR-Florida,Active,2024-01-01,70000.97,-2884318847,Average,1,Junior,17500.2425,87501.2125
+Frank,Smith,32,Cloud Tech-New York,Active,2021-04-18,76812.47,-5200894345,Poor,0,Junior,19203.1175,96015.5875
+David,Johnson,25,Finance-Florida,Inactive,2023-01-16,82614.7,-8105485100,Average,1,Junior,20653.675,103268.375
+Grace,Jones,40,Sales-Nevada,Active,2024-10-20,111645.97,-7490753997,Good,1,Senior,27911.4925,139557.4625
+Heidi,Johnson,25,HR-California,Inactive,2024-10-13,112414.91,-9354492682,Good,0,Junior,28103.7275,140518.6375
+David,Brown,40,Admin-California,Inactive,2022-09-21,52031.74,-1589357125,Good,1,Senior,13007.935,65039.674999999996
+Grace,Brown,30,Finance-New York,Pending,2022-12-29,51887.65,-6110627370,Good,0,Junior,12971.9125,64859.5625
+Alice,Davis,25,DevOps-Florida,Active,2024-11-10,82318.89,-5869886496,Good,1,Junior,20579.7225,102898.6125
+Grace,Brown,35,Admin-Florida,Inactive,2021-11-22,103286.08,-6776228276,Average,0,Senior,25821.52,129107.6
+Grace,Davis,35,Cloud Tech-Florida,Active,2024-03-14,87759.33,-2881377027,Average,0,Senior,21939.8325,109699.1625
+Frank,Brown,30,DevOps-Texas,Pending,2020-03-23,102796.32,-5196115939,Good,0,Junior,25699.08,128495.40000000001
+David,Jones,25,Sales-New York,Active,2020-09-15,83149.27,-8215454469,Poor,1,Junior,20787.3175,103936.58750000001
+David,Garcia,40,DevOps-California,Inactive,2020-12-09,92412.49,-2296044326,Excellent,1,Senior,23103.1225,115515.6125
+Bob,Davis,30,HR-Texas,Pending,2020-02-22,115022.1,-185106793,Good,0,Junior,28755.525,143777.625
+Grace,Williams,40,DevOps-New York,Active,2023-04-27,98343.01,-9756792286,Poor,0,Senior,24585.7525,122928.7625
+Bob,Miller,35,DevOps-Illinois,Active,2024-06-18,118869.1,-7725199662,Excellent,1,Senior,29717.275,148586.375
+Frank,Smith,32,Finance-Nevada,Inactive,2020-05-21,85417.26,-6580741208,Good,1,Junior,21354.315,106771.575
+Grace,Brown,40,Cloud Tech-Florida,Inactive,2023-07-25,112410.25,-4818139889,Good,1,Senior,28102.5625,140512.8125
+Charlie,Johnson,40,Admin-Nevada,Pending,2023-08-25,68905.77,-9837801819,Average,0,Senior,17226.4425,86132.21250000001
+Heidi,Garcia,40,Finance-Nevada,Pending,2021-07-03,72561.32,-4339718955,Excellent,1,Senior,18140.33,90701.65000000001
+Bob,Brown,35,Finance-New York,Inactive,2023-03-13,92723.22,-9070562607,Excellent,1,Senior,23180.805,115904.025
+Alice,Johnson,40,HR-New York,Inactive,2021-03-10,74837.75,-5641118241,Poor,0,Senior,18709.4375,93547.1875
+Eva,Miller,32,DevOps-California,Pending,2020-01-21,86163.91,-2412462094,Average,1,Junior,21540.9775,107704.88750000001
+David,Miller,40,Finance-Illinois,Active,2023-11-15,83326.52,-2004615264,Average,1,Senior,20831.63,104158.15000000001
+Heidi,Miller,25,Cloud Tech-California,Active,2022-04-08,98425.1,-4610339936,Average,1,Junior,24606.275,123031.375
+Frank,Johnson,40,Sales-Illinois,Inactive,2022-05-21,119764.2,-8861405785,Average,0,Senior,29941.05,149705.25
+Frank,Brown,40,HR-California,Inactive,2021-04-17,58445.91,-1706304890,Excellent,0,Senior,14611.4775,73057.38750000001
+Bob,Miller,32,DevOps-New York,Active,2021-03-19,101702.33,-3824967182,Excellent,0,Junior,25425.5825,127127.9125
+Eva,Jones,25,Admin-California,Active,2022-01-09,85155.05639558233,-2582386869,Good,0,Junior,21288.764098895583,106443.82049447791
+Charlie,Davis,35,Cloud Tech-Texas,Pending,2021-08-21,98819.22,-794200748,Good,0,Senior,24704.805,123524.025
+Heidi,Johnson,25,Cloud Tech-Illinois,Inactive,2022-08-19,83509.99,-4653984027,Average,0,Junior,20877.4975,104387.4875
+Alice,Johnson,35,Finance-Texas,Active,2022-03-31,84422.26,-9141612845,Average,0,Senior,21105.565,105527.825
+Alice,Brown,30,Admin-Illinois,Inactive,2020-06-23,119574.27,-3985547434,Average,1,Junior,29893.5675,149467.8375
+Grace,Johnson,32,Sales-Illinois,Active,2024-05-07,86580.08,-5379502096,Good,1,Junior,21645.02,108225.1
+Heidi,Johnson,35,Sales-Florida,Inactive,2023-03-10,93471.91,-26876810,Poor,0,Senior,23367.9775,116839.88750000001
+Bob,Miller,30,DevOps-New York,Inactive,2023-09-14,55683.12,-8071569561,Poor,1,Junior,13920.78,69603.90000000001
+Bob,Brown,30,Cloud Tech-Florida,Inactive,2023-11-12,91566.78,-175370303,Good,1,Junior,22891.695,114458.475
+David,Miller,35,DevOps-California,Pending,2024-10-26,81782.19,-5319433749,Good,0,Senior,20445.5475,102227.7375
+Eva,Davis,32,DevOps-New York,Inactive,2020-08-23,88119.37,-4793036148,Good,1,Junior,22029.8425,110149.2125
+Eva,Garcia,30,Cloud Tech-Texas,Active,2024-06-11,71532.83,-8728399920,Good,1,Junior,17883.2075,89416.0375
+Eva,Davis,40,Cloud Tech-Florida,Pending,2021-09-14,98981.36,-9212493842,Good,1,Senior,24745.34,123726.7
+Heidi,Garcia,40,Cloud Tech-Illinois,Active,2024-12-26,80242.01,-894870604,Good,1,Senior,20060.5025,100302.5125
+Eva,Miller,25,Cloud Tech-New York,Pending,2024-09-08,110236.18,-6641877579,Average,1,Junior,27559.045,137795.22499999998
+Alice,Davis,35,Sales-Texas,Active,2022-08-21,86327.47,-3046875062,Average,0,Senior,21581.8675,107909.3375
+Eva,Brown,30,Sales-Florida,Pending,2024-07-25,84420.81,-5190361331,Average,0,Junior,21105.2025,105526.0125
+Frank,Smith,40,HR-California,Pending,2020-08-02,110041.32,-5411076094,Average,0,Senior,27510.33,137551.65000000002
+Heidi,Miller,35,DevOps-Florida,Pending,2020-03-16,81837.81,-4317350582,Good,1,Senior,20459.4525,102297.2625
+Frank,Garcia,25,Finance-Illinois,Active,2023-09-08,110855.72,-1997179109,Poor,0,Junior,27713.93,138569.65
+Alice,Jones,30,Sales-California,Pending,2024-03-29,84894.52,-651207048,Excellent,1,Junior,21223.63,106118.15000000001
+Alice,Garcia,30,HR-Illinois,Active,2021-08-12,80668.13,-6110804660,Good,1,Junior,20167.0325,100835.1625
+Bob,Jones,25,DevOps-Illinois,Active,2023-12-24,61086.47,-9639907675,Excellent,1,Junior,15271.6175,76358.0875
+Grace,Johnson,25,Admin-Texas,Inactive,2020-08-28,95339.68,-9915078592,Poor,1,Junior,23834.92,119174.59999999999
+Eva,Davis,32,DevOps-California,Inactive,2024-09-05,83774.97,-1109193927,Average,0,Junior,20943.7425,104718.7125
+Heidi,Jones,32,Admin-Florida,Active,2023-05-12,85576.86,-4567972319,Poor,0,Junior,21394.215,106971.075
+Bob,Garcia,35,Finance-California,Pending,2021-07-01,107438.46,-249685497,Good,1,Senior,26859.615,134298.075
+Eva,Johnson,32,Sales-Nevada,Inactive,2024-11-07,60401.68,-2274954507,Average,0,Junior,15100.42,75502.1
+Frank,Smith,35,Sales-Illinois,Inactive,2022-07-21,115299.66,-9203880652,Good,1,Senior,28824.915,144124.575
+David,Brown,32,Finance-New York,Inactive,2020-03-30,72272.34,-3315377958,Average,0,Junior,18068.085,90340.42499999999
+Grace,Brown,40,DevOps-Nevada,Active,2022-10-11,117537.71,-9594652169,Excellent,0,Senior,29384.4275,146922.1375
+Frank,Brown,25,Finance-Texas,Pending,2022-07-24,51074.33,-7303379336,Excellent,1,Junior,12768.5825,63842.912500000006
+Charlie,Jones,25,Finance-California,Inactive,2023-06-30,98489.32,-5636205014,Excellent,0,Junior,24622.33,123111.65000000001
+Frank,Smith,32,Finance-California,Pending,2024-01-11,112120.71,-812473949,Poor,1,Junior,28030.1775,140150.8875
+Alice,Jones,32,Cloud Tech-New York,Pending,2023-11-02,114465.04,-334234257,Good,0,Junior,28616.26,143081.3
+Bob,Davis,40,Cloud Tech-Nevada,Pending,2024-11-22,57035.51,-3230241025,Poor,1,Senior,14258.8775,71294.3875
+Eva,Jones,25,Cloud Tech-California,Active,2021-08-23,75092.43,-1534735527,Excellent,1,Junior,18773.1075,93865.53749999999
+David,Smith,32,Finance-Illinois,Pending,2024-06-11,62603.98,-9611223385,Good,0,Junior,15650.995,78254.975
+Grace,Smith,32,DevOps-New York,Inactive,2023-04-09,60018.24,-5596309937,Excellent,0,Junior,15004.56,75022.8
+Eva,Davis,40,HR-Nevada,Active,2024-07-05,82567.73,-4253042896,Poor,1,Senior,20641.9325,103209.66249999999
+Charlie,Smith,25,Finance-California,Pending,2021-09-04,94725.71,-3179128684,Poor,0,Junior,23681.4275,118407.13750000001
+Eva,Garcia,40,HR-New York,Inactive,2024-10-13,83824.56,-7872558776,Poor,0,Senior,20956.14,104780.7
+Frank,Smith,32,HR-Nevada,Inactive,2020-02-14,118456.11,-4969033372,Excellent,1,Junior,29614.0275,148070.1375
+Eva,Brown,25,Sales-Nevada,Pending,2020-04-10,113743.19,-6346692547,Good,1,Junior,28435.7975,142178.9875
+Eva,Garcia,30,Sales-California,Active,2023-07-27,63309.24,-1214785389,Good,0,Junior,15827.31,79136.55
+Charlie,Garcia,25,DevOps-Nevada,Active,2021-09-24,105202.73,-7895677664,Excellent,1,Junior,26300.6825,131503.4125
+Frank,Davis,30,Cloud Tech-California,Inactive,2024-03-10,79085.22,-7546027340,Good,1,Junior,19771.305,98856.525
+Frank,Williams,32,Sales-California,Active,2021-06-10,113983.43,-5148881430,Excellent,1,Junior,28495.8575,142479.28749999998
+Eva,Williams,35,Cloud Tech-Florida,Active,2020-10-15,102790.6,-1150835353,Good,0,Senior,25697.65,128488.25
+Grace,Smith,32,HR-Texas,Inactive,2020-01-29,68512.1,-4439284043,Average,0,Junior,17128.025,85640.125
+Frank,Garcia,35,Sales-Florida,Pending,2022-01-30,57584.23,-5669078262,Average,1,Senior,14396.0575,71980.2875
+Alice,Williams,32,Sales-California,Pending,2021-03-29,95335.67,-3373898774,Poor,0,Junior,23833.9175,119169.5875
+Heidi,Williams,35,DevOps-Florida,Active,2020-10-13,53174.28,-1536637779,Average,1,Senior,13293.57,66467.85
+Heidi,Smith,25,Cloud Tech-New York,Pending,2020-10-04,77205.21,-5292407552,Average,0,Junior,19301.3025,96506.51250000001
+Grace,Williams,32,DevOps-Nevada,Active,2024-12-18,79041.92,-6668459089,Average,1,Junior,19760.48,98802.4
+Heidi,Jones,32,Finance-California,Active,2023-11-14,75937.1,-2259999662,Excellent,1,Junior,18984.275,94921.375
+David,Johnson,35,Cloud Tech-Nevada,Inactive,2023-01-20,113118.73,-6186371596,Average,0,Senior,28279.6825,141398.4125
+Alice,Davis,40,HR-New York,Active,2024-10-02,107693.38,-4121820969,Average,1,Senior,26923.345,134616.725
+David,Johnson,32,Cloud Tech-Texas,Inactive,2021-05-13,119217.46,-2316433480,Poor,0,Junior,29804.365,149021.825
+David,Smith,25,Sales-New York,Pending,2021-03-18,106913.71,-7058025661,Average,0,Junior,26728.4275,133642.1375
+Charlie,Brown,32,Cloud Tech-California,Active,2020-09-23,87815.08,-1286716322,Average,1,Junior,21953.77,109768.85
+Bob,Davis,25,Admin-Texas,Inactive,2024-06-05,105190.21,-4672994937,Good,1,Junior,26297.5525,131487.7625
+Alice,Smith,30,HR-Texas,Active,2024-02-28,79467.24,-7430271692,Poor,0,Junior,19866.81,99334.05
+Bob,Garcia,40,Finance-California,Pending,2023-04-30,57633.78,-8597779013,Poor,1,Senior,14408.445,72042.225
+Alice,Brown,32,HR-Florida,Pending,2020-03-04,54257.78,-7546926328,Poor,1,Junior,13564.445,67822.225
+Grace,Johnson,40,DevOps-Texas,Inactive,2023-12-29,113679.06,-6762916031,Poor,1,Senior,28419.765,142098.825
+Bob,Smith,35,Sales-New York,Active,2020-09-15,69251.12,-4841376814,Poor,1,Senior,17312.78,86563.9
+Frank,Garcia,40,Sales-Illinois,Inactive,2022-07-18,85388.58,-1185672437,Poor,1,Senior,21347.145,106735.725
+Bob,Davis,32,DevOps-New York,Inactive,2022-07-13,112166.37,-701765635,Excellent,0,Junior,28041.5925,140207.9625
+Heidi,Davis,40,Finance-Nevada,Active,2021-10-02,79873.48,-41257770,Average,0,Senior,19968.37,99841.84999999999
+Frank,Miller,30,DevOps-Florida,Active,2020-07-05,108224.03,-1837274219,Poor,1,Junior,27056.0075,135280.0375
+Bob,Garcia,35,Admin-Illinois,Active,2023-04-16,116963.72,-9124186209,Average,1,Senior,29240.93,146204.65
+Bob,Jones,40,HR-Nevada,Inactive,2024-11-12,114109.06,-4275230836,Average,1,Senior,28527.265,142636.325
+Eva,Williams,32,HR-California,Active,2023-03-29,85518.88,-816470899,Excellent,0,Junior,21379.72,106898.6
+Heidi,Brown,30,Cloud Tech-California,Pending,2022-01-22,58041.97,-6335331059,Poor,1,Junior,14510.4925,72552.4625
+David,Garcia,40,Sales-Illinois,Pending,2023-10-14,94988.94,-531312205,Good,0,Senior,23747.235,118736.175
+Eva,Miller,25,Admin-California,Pending,2024-04-10,71628.93,-8155839385,Excellent,0,Junior,17907.2325,89536.16249999999
+Alice,Williams,30,Admin-Illinois,Pending,2022-03-31,54870.98,-6133155205,Good,0,Junior,13717.745,68588.725
+Alice,Williams,25,DevOps-Illinois,Active,2022-02-09,79388.27,-5063731494,Average,1,Junior,19847.0675,99235.33750000001
+Frank,Smith,35,DevOps-California,Pending,2023-05-06,55946.99,-136497188,Average,0,Senior,13986.7475,69933.7375
+Charlie,Williams,32,Cloud Tech-Nevada,Active,2021-07-11,81017.91,-2419562524,Excellent,1,Junior,20254.4775,101272.38750000001
+Heidi,Jones,40,HR-New York,Pending,2020-08-21,74162.1,-7150997682,Excellent,0,Senior,18540.525,92702.625
+Heidi,Davis,32,DevOps-California,Active,2021-03-27,77668.44,-8903091435,Good,1,Junior,19417.11,97085.55
+Alice,Miller,30,HR-New York,Active,2024-04-14,67886.37,-3910257431,Poor,0,Junior,16971.5925,84857.9625
+Alice,Williams,40,DevOps-Florida,Active,2020-09-21,76614.52,-6303975244,Good,1,Senior,19153.63,95768.15000000001
+Frank,Smith,25,Finance-Nevada,Active,2022-06-12,51311.91,-864035532,Excellent,0,Junior,12827.9775,64139.887500000004
+Frank,Jones,32,Finance-Illinois,Inactive,2023-12-24,94809.92,-8033968526,Good,1,Junior,23702.48,118512.4
+Grace,Johnson,25,HR-New York,Pending,2022-07-31,108241.81,-171302320,Excellent,1,Junior,27060.4525,135302.2625
+Bob,Davis,40,Cloud Tech-New York,Inactive,2023-04-21,78031.49,-2983381673,Good,1,Senior,19507.8725,97539.3625
+Eva,Davis,35,Admin-California,Active,2020-06-05,85733.83,-2336293448,Excellent,1,Senior,21433.4575,107167.2875
+David,Miller,35,HR-Nevada,Pending,2024-07-27,60338.29,-7347156626,Excellent,0,Senior,15084.5725,75422.8625
+Eva,Davis,30,Admin-Illinois,Active,2024-04-05,103140.67,-7689627065,Excellent,0,Junior,25785.1675,128925.8375
+Heidi,Williams,40,Sales-Illinois,Inactive,2023-10-26,114690.8,-1498282466,Poor,1,Senior,28672.7,143363.5
+Frank,Smith,35,Admin-Florida,Active,2022-08-18,80954.56,-4746897151,Good,0,Senior,20238.64,101193.2
+Eva,Davis,32,Cloud Tech-California,Pending,2020-05-31,71728.55,-7323008575,Good,1,Junior,17932.1375,89660.6875
+Alice,Davis,35,HR-Texas,Pending,2024-11-04,118415.8,-6656749159,Good,1,Senior,29603.95,148019.75
+Grace,Johnson,40,Sales-Illinois,Pending,2020-03-25,81481.36,-1692364586,Excellent,0,Senior,20370.34,101851.7
+David,Johnson,35,Sales-Florida,Pending,2020-11-04,117040.57,-5066337049,Good,1,Senior,29260.1425,146300.71250000002
+Frank,Brown,25,Sales-Nevada,Active,2020-03-21,67342.06,-2497243991,Good,1,Junior,16835.515,84177.575
+Heidi,Jones,32,Sales-Illinois,Active,2022-01-15,76099.64,-116691835,Excellent,0,Junior,19024.91,95124.55
+Grace,Williams,35,DevOps-Illinois,Active,2024-06-04,94162.06,-2644886945,Average,1,Senior,23540.515,117702.575
+Frank,Davis,25,Sales-Nevada,Inactive,2021-08-04,67639.7,-1195243639,Excellent,1,Junior,16909.925,84549.625
+Charlie,Garcia,35,Cloud Tech-Illinois,Pending,2020-10-16,114172.25,-2701168645,Good,1,Senior,28543.0625,142715.3125
+Grace,Davis,30,Sales-Nevada,Active,2021-09-26,89124.54,-2252237280,Excellent,1,Junior,22281.135,111405.67499999999
+Frank,Smith,30,DevOps-Nevada,Pending,2023-11-04,113871.36,-7932302345,Average,0,Junior,28467.84,142339.2
+Grace,Brown,32,HR-Texas,Inactive,2021-09-24,62618.4,-7912141613,Excellent,0,Junior,15654.6,78273.0
+Heidi,Jones,30,Admin-New York,Active,2020-06-07,70705.45,-1509377099,Good,0,Junior,17676.3625,88381.8125
+Alice,Garcia,35,Sales-New York,Pending,2022-02-10,60797.69,-4090138068,Average,1,Senior,15199.4225,75997.1125
+Charlie,Brown,40,Cloud Tech-Florida,Inactive,2023-10-17,100371.0,-8477596554,Poor,1,Senior,25092.75,125463.75
+Eva,Miller,40,Admin-Illinois,Active,2021-09-25,117591.76,-5356690550,Good,0,Senior,29397.94,146989.69999999998
+David,Jones,35,DevOps-Illinois,Inactive,2022-08-03,103860.7,-762091842,Average,1,Senior,25965.175,129825.875
+Grace,Davis,30,Admin-Illinois,Active,2024-11-22,67500.22,-5797863049,Average,1,Junior,16875.055,84375.275
+Frank,Davis,32,Cloud Tech-Nevada,Pending,2024-10-09,58727.44,-5057397690,Poor,1,Junior,14681.86,73409.3
+Charlie,Jones,35,Finance-Illinois,Active,2024-08-28,80623.08,-5671649327,Excellent,1,Senior,20155.77,100778.85
+David,Davis,40,HR-Texas,Inactive,2020-04-19,77751.78,-9802714871,Excellent,0,Senior,19437.945,97189.725
+Grace,Williams,25,HR-New York,Active,2021-10-14,115157.81,-7178333210,Good,0,Junior,28789.4525,143947.2625
+Frank,Jones,30,Admin-Texas,Inactive,2024-08-26,83071.85,-6025643470,Poor,0,Junior,20767.9625,103839.8125
+Heidi,Brown,40,Sales-Texas,Active,2020-02-08,67914.67,-2871539914,Excellent,1,Senior,16978.6675,84893.3375
+Grace,Jones,25,HR-New York,Inactive,2020-09-06,53342.46,-6686334140,Poor,0,Junior,13335.615,66678.075
+Heidi,Garcia,25,Cloud Tech-Florida,Pending,2023-01-02,51150.47,-1159319524,Excellent,0,Junior,12787.6175,63938.0875
+David,Davis,30,HR-Florida,Active,2023-06-13,74697.12,-6904098365,Average,1,Junior,18674.28,93371.4
+Charlie,Williams,25,Sales-California,Active,2022-12-13,88085.74,-5528993159,Excellent,1,Junior,22021.435,110107.175
+Alice,Williams,40,Finance-Texas,Pending,2022-03-03,118672.76,-8752437728,Poor,0,Senior,29668.19,148340.94999999998
+Alice,Miller,35,Cloud Tech-California,Active,2024-02-10,95997.31,-4209548148,Average,0,Senior,23999.3275,119996.6375
+Frank,Brown,30,Cloud Tech-California,Pending,2021-11-24,106945.62,-7374605232,Average,0,Junior,26736.405,133682.025
+Heidi,Johnson,40,DevOps-New York,Active,2020-05-09,100123.15,-276420864,Average,0,Senior,25030.7875,125153.9375
+Alice,Johnson,35,Admin-Texas,Active,2024-12-19,52933.42,-6756618442,Poor,1,Senior,13233.355,66166.775
+Grace,Jones,32,Finance-California,Active,2024-03-22,95283.03,-8612590471,Good,0,Junior,23820.7575,119103.7875
+Alice,Miller,35,HR-Texas,Inactive,2022-06-13,112264.06,-9277423329,Good,0,Senior,28066.015,140330.075
+Grace,Smith,35,Admin-Florida,Pending,2022-10-15,75714.28,-5912662014,Good,1,Senior,18928.57,94642.85
+Eva,Jones,25,DevOps-Florida,Active,2022-05-31,92171.73,-7201859625,Poor,0,Junior,23042.9325,115214.66249999999
+Eva,Miller,35,Cloud Tech-Texas,Inactive,2023-09-15,70694.8,-3013674925,Average,1,Senior,17673.7,88368.5
+Grace,Brown,30,DevOps-Florida,Inactive,2022-07-04,52964.86,-1764750110,Good,1,Junior,13241.215,66206.075
+Frank,Brown,32,Finance-California,Pending,2024-06-08,116353.31,-1783099973,Poor,1,Junior,29088.3275,145441.6375
+Grace,Brown,35,Sales-Nevada,Pending,2020-11-23,116695.26,-1926764920,Good,0,Senior,29173.815,145869.07499999998
+Heidi,Brown,25,Admin-Texas,Active,2024-05-13,95161.4,-5182606887,Excellent,0,Junior,23790.35,118951.75
+Alice,Brown,32,Admin-Nevada,Inactive,2022-01-29,76040.94,-7189813128,Good,1,Junior,19010.235,95051.175
+Charlie,Miller,32,HR-Florida,Inactive,2023-08-23,69508.28,-2087510292,Good,0,Junior,17377.07,86885.35
+Alice,Miller,30,Finance-Illinois,Inactive,2023-02-24,58243.27,-2184011844,Average,0,Junior,14560.8175,72804.0875
+Heidi,Williams,30,Sales-California,Pending,2022-10-02,64012.48,-8260340847,Poor,1,Junior,16003.12,80015.6
+Bob,Garcia,40,Admin-Nevada,Inactive,2020-06-28,106735.93,-7297585987,Average,1,Senior,26683.9825,133419.91249999998
+Frank,Johnson,35,DevOps-Texas,Pending,2023-01-15,70325.36,-3103032431,Average,0,Senior,17581.34,87906.7
+Charlie,Davis,30,HR-Illinois,Active,2020-09-05,118959.28,-9839542960,Average,1,Junior,29739.82,148699.1
+David,Brown,40,Cloud Tech-California,Pending,2023-03-18,75823.78,-8446267145,Average,0,Senior,18955.945,94779.725
+Charlie,Smith,32,Cloud Tech-Texas,Inactive,2022-03-26,119971.65,-2831435988,Average,0,Junior,29992.9125,149964.5625
+Grace,Davis,40,Sales-Texas,Active,2021-10-11,94963.7,-2625660930,Good,0,Senior,23740.925,118704.625
+Frank,Miller,30,Sales-Nevada,Pending,2021-01-07,103744.71,-4181861514,Average,0,Junior,25936.1775,129680.88750000001
+Alice,Smith,25,Sales-New York,Inactive,2020-12-03,61337.69,-5423401635,Average,1,Junior,15334.4225,76672.1125
+David,Smith,35,Sales-California,Active,2021-05-28,63741.13,-1128497184,Poor,1,Senior,15935.2825,79676.41249999999
+Eva,Smith,30,DevOps-California,Pending,2022-12-28,56539.99,-9484910255,Excellent,1,Junior,14134.9975,70674.9875
+Charlie,Williams,30,DevOps-Illinois,Pending,2023-05-24,73633.37,-2588967923,Good,1,Junior,18408.3425,92041.7125
+Alice,Miller,25,Cloud Tech-Texas,Pending,2024-04-28,90373.99,-822269404,Good,0,Junior,22593.4975,112967.4875
+Grace,Smith,32,DevOps-Texas,Inactive,2024-12-25,93901.48,-3967275783,Good,0,Junior,23475.37,117376.84999999999
+Eva,Brown,40,Admin-Nevada,Inactive,2021-09-01,81748.09,-4683414650,Average,1,Senior,20437.0225,102185.11249999999
+Charlie,Jones,40,Finance-Florida,Inactive,2021-02-21,73813.48,-1131290147,Average,0,Senior,18453.37,92266.84999999999
+Frank,Smith,35,Finance-New York,Inactive,2022-11-20,89315.59,-7068277880,Average,0,Senior,22328.8975,111644.48749999999
+Heidi,Williams,25,HR-Florida,Active,2020-10-15,56776.82,-6093068537,Poor,0,Junior,14194.205,70971.025
+Grace,Davis,32,Finance-New York,Active,2024-07-24,72920.51,-9097283214,Excellent,1,Junior,18230.1275,91150.6375
+Frank,Miller,30,Admin-Florida,Pending,2022-08-14,84913.18,-2850676250,Average,1,Junior,21228.295,106141.47499999999
+Alice,Garcia,25,Finance-Illinois,Inactive,2021-05-08,65060.11,-5381447442,Excellent,1,Junior,16265.0275,81325.1375
+Alice,Williams,35,Finance-Illinois,Pending,2023-10-09,82941.08,-963480796,Poor,0,Senior,20735.27,103676.35
+Bob,Smith,40,Admin-California,Pending,2022-01-19,103469.97,-509754509,Good,1,Senior,25867.4925,129337.4625
+Grace,Miller,25,Sales-Illinois,Active,2022-01-12,88725.6,-5265016730,Average,1,Junior,22181.4,110907.0
+Heidi,Jones,32,HR-Illinois,Pending,2023-06-05,58316.77,-8826170242,Excellent,1,Junior,14579.1925,72895.9625
+Grace,Smith,35,HR-Illinois,Inactive,2024-03-26,60098.72,-7654562840,Excellent,1,Senior,15024.68,75123.4
+Grace,Williams,32,Cloud Tech-Texas,Active,2020-10-07,99951.43,-7722560530,Average,1,Junior,24987.8575,124939.28749999999
+Heidi,Johnson,30,Sales-Illinois,Active,2021-11-02,115195.81,-3402665022,Good,1,Junior,28798.9525,143994.7625
+Grace,Brown,32,DevOps-California,Pending,2021-11-19,85512.05,-7416787255,Good,0,Junior,21378.0125,106890.0625
+Heidi,Garcia,32,HR-Florida,Active,2022-01-24,73186.77,-8621102257,Good,0,Junior,18296.6925,91483.46250000001
+Grace,Davis,32,HR-Nevada,Pending,2023-07-12,51865.3,-305690673,Poor,1,Junior,12966.325,64831.625
+David,Williams,25,Sales-Florida,Active,2022-12-09,94031.77,-4716392822,Excellent,1,Junior,23507.9425,117539.71250000001
+Grace,Miller,30,DevOps-New York,Active,2023-03-18,116374.36,-4143637188,Excellent,0,Junior,29093.59,145467.95
+Alice,Garcia,40,HR-Florida,Active,2022-04-25,98335.02,-2392312603,Excellent,0,Senior,24583.755,122918.77500000001
+Heidi,Garcia,25,DevOps-New York,Pending,2021-02-28,89262.07,-3260931065,Poor,1,Junior,22315.5175,111577.58750000001
+Heidi,Garcia,32,Finance-California,Active,2022-07-30,113848.69,-8433567085,Excellent,1,Junior,28462.1725,142310.8625
+Frank,Smith,35,Sales-Florida,Active,2021-05-19,69530.45,-414545634,Poor,1,Senior,17382.6125,86913.0625
+Eva,Brown,35,DevOps-New York,Pending,2023-12-14,84230.22,-200053473,Good,1,Senior,21057.555,105287.775
+Eva,Smith,35,Cloud Tech-Illinois,Pending,2023-01-17,76578.59,-9162475540,Average,0,Senior,19144.6475,95723.23749999999
+Frank,Miller,30,HR-Texas,Inactive,2024-01-02,55532.06,-1082555988,Excellent,1,Junior,13883.015,69415.075
+Eva,Smith,40,Admin-New York,Pending,2021-07-09,115311.68,-5343961128,Excellent,1,Senior,28827.92,144139.59999999998
+Charlie,Johnson,25,Sales-Nevada,Pending,2021-05-05,66972.06,-1093371188,Good,1,Junior,16743.015,83715.075
+David,Brown,30,Cloud Tech-Texas,Inactive,2021-11-07,100215.06,-5473820235,Average,1,Junior,25053.765,125268.825
+Charlie,Brown,25,Sales-New York,Inactive,2023-08-30,115452.25,-8485571616,Poor,0,Junior,28863.0625,144315.3125
+Heidi,Miller,30,HR-California,Inactive,2023-08-15,54141.38,-6880294239,Average,0,Junior,13535.345,67676.72499999999
+David,Davis,32,DevOps-Nevada,Active,2020-12-24,79251.95,-9036788126,Good,0,Junior,19812.9875,99064.9375
+Alice,Johnson,40,Finance-New York,Pending,2024-11-21,114822.78,-8686694319,Good,1,Senior,28705.695,143528.475
+Alice,Williams,35,Sales-Illinois,Active,2021-11-17,69919.32,-2939087883,Average,1,Senior,17479.83,87399.15000000001
+Heidi,Smith,30,Sales-Florida,Inactive,2021-01-29,106616.97,-4344812307,Poor,0,Junior,26654.2425,133271.2125
+Heidi,Jones,35,DevOps-New York,Active,2024-02-17,73597.85,-3402424032,Poor,1,Senior,18399.4625,91997.3125
+David,Smith,30,Sales-Nevada,Inactive,2024-08-20,79939.23,-8105955183,Excellent,1,Junior,19984.8075,99924.03749999999
+Grace,Garcia,25,Admin-New York,Inactive,2021-10-24,85155.05639558233,-2694500533,Poor,0,Junior,21288.764098895583,106443.82049447791
+Grace,Smith,30,Finance-California,Inactive,2021-09-10,90772.25,-2408916497,Average,0,Junior,22693.0625,113465.3125
+Eva,Williams,35,DevOps-New York,Active,2023-09-29,58275.74,-3735439626,Good,0,Senior,14568.935,72844.675
+Grace,Smith,32,DevOps-California,Pending,2020-08-28,94709.79,-3652717271,Excellent,0,Junior,23677.4475,118387.23749999999
+Frank,Johnson,32,Admin-New York,Active,2022-09-06,60722.99,-2397240421,Excellent,1,Junior,15180.7475,75903.7375
+Frank,Johnson,40,DevOps-Illinois,Inactive,2024-03-31,87626.24,-6931216375,Good,1,Senior,21906.56,109532.8
+David,Brown,30,DevOps-Illinois,Active,2022-12-12,81272.36,-1820916600,Poor,0,Junior,20318.09,101590.45
+Bob,Miller,32,Cloud Tech-Texas,Pending,2022-11-01,64150.97,-23142899,Good,1,Junior,16037.7425,80188.7125
+Charlie,Davis,35,Sales-Florida,Active,2023-10-25,64378.1,-1851327971,Poor,0,Senior,16094.525,80472.625
+Bob,Jones,32,Finance-Texas,Inactive,2020-09-27,85927.35,-4572308480,Good,0,Junior,21481.8375,107409.1875
+Alice,Garcia,32,Finance-Nevada,Inactive,2024-01-21,51523.93,-18418619,Average,1,Junior,12880.9825,64404.9125
+Alice,Smith,30,Sales-Texas,Active,2022-05-17,74117.02,-3036625435,Poor,0,Junior,18529.255,92646.27500000001
+Alice,Smith,25,Finance-Texas,Inactive,2022-04-17,62598.69,-1721314518,Average,1,Junior,15649.6725,78248.3625
+Grace,Williams,35,Finance-Florida,Inactive,2022-02-08,55617.5,-5151092267,Excellent,1,Senior,13904.375,69521.875
+Charlie,Miller,35,Cloud Tech-New York,Pending,2022-03-15,87018.98,-5926249450,Good,1,Senior,21754.745,108773.72499999999
+David,Johnson,25,Cloud Tech-California,Inactive,2023-10-11,100336.58,-4754102251,Excellent,1,Junior,25084.145,125420.725
+Grace,Jones,30,Admin-Florida,Inactive,2020-11-13,69295.48,-6771196420,Excellent,0,Junior,17323.87,86619.34999999999
+Bob,Brown,25,DevOps-Florida,Pending,2024-04-17,115536.66,-5226557675,Excellent,1,Junior,28884.165,144420.825
+David,Johnson,30,Cloud Tech-Texas,Pending,2020-03-09,81250.87,-9523668787,Excellent,0,Junior,20312.7175,101563.5875
+Alice,Garcia,30,DevOps-Texas,Inactive,2022-06-17,66403.75,-7883619688,Good,0,Junior,16600.9375,83004.6875
+Alice,Miller,30,Sales-California,Active,2024-07-28,114147.79,-3135030586,Excellent,0,Junior,28536.9475,142684.7375
+Frank,Garcia,30,HR-New York,Pending,2022-12-03,65472.99,-2105524727,Good,0,Junior,16368.2475,81841.2375
+Alice,Davis,32,Sales-Nevada,Active,2023-07-06,97512.51,-6333021259,Good,1,Junior,24378.1275,121890.6375
+Alice,Brown,35,DevOps-Nevada,Inactive,2024-05-28,86712.41,-6501917919,Average,1,Senior,21678.1025,108390.51250000001
+Grace,Davis,30,HR-Florida,Active,2024-03-25,87654.98,-2521310961,Poor,0,Junior,21913.745,109568.72499999999
+David,Williams,35,DevOps-New York,Inactive,2020-04-28,89367.02,-2728476569,Poor,0,Senior,22341.755,111708.77500000001
+Charlie,Garcia,40,Admin-California,Active,2021-11-07,95269.41,-4120092819,Good,1,Senior,23817.3525,119086.76250000001
+Frank,Williams,25,Sales-Nevada,Active,2020-04-15,68792.31,-6678498435,Average,0,Junior,17198.0775,85990.3875
+Alice,Smith,25,Admin-Illinois,Pending,2023-10-07,89119.53,-2418623689,Good,1,Junior,22279.8825,111399.4125
+Frank,Davis,35,Cloud Tech-New York,Active,2024-02-27,58212.13,-3628917755,Good,0,Senior,14553.0325,72765.16249999999
+Heidi,Miller,30,DevOps-Illinois,Pending,2021-02-22,77764.24,-6205634110,Good,1,Junior,19441.06,97205.3
+Frank,Garcia,35,Finance-Florida,Pending,2023-08-21,75148.17,-5950342810,Average,0,Senior,18787.0425,93935.2125
+Heidi,Jones,40,Cloud Tech-Nevada,Inactive,2024-04-08,108781.18,-3904383033,Poor,0,Senior,27195.295,135976.47499999998
+Frank,Brown,35,Finance-Texas,Pending,2024-11-04,65489.19,-1990970050,Average,1,Senior,16372.2975,81861.4875
+Eva,Johnson,32,Sales-Illinois,Pending,2022-05-05,70663.46,-4054683564,Excellent,0,Junior,17665.865,88329.32500000001
+David,Miller,40,Sales-New York,Inactive,2023-02-01,95822.56,-2156818208,Average,0,Senior,23955.64,119778.2
+Eva,Miller,40,DevOps-Nevada,Pending,2022-10-01,82258.03,-6790422710,Average,1,Senior,20564.5075,102822.5375
+Frank,Williams,30,Admin-Nevada,Pending,2022-09-27,62883.34,-3322889856,Average,0,Junior,15720.835,78604.17499999999
+Alice,Davis,32,Cloud Tech-Texas,Pending,2020-04-09,103503.72,-2545960632,Average,1,Junior,25875.93,129379.65
+David,Garcia,25,DevOps-New York,Active,2021-03-23,85401.3,-9912971023,Poor,1,Junior,21350.325,106751.625
+Heidi,Garcia,40,Cloud Tech-Texas,Pending,2023-02-03,85155.05639558233,-8171752420,Excellent,0,Senior,21288.764098895583,106443.82049447791
+Eva,Smith,32,HR-Texas,Pending,2024-07-23,98850.14,-4955112746,Poor,0,Junior,24712.535,123562.675
+Charlie,Smith,25,Cloud Tech-Illinois,Active,2021-05-08,63435.24,-4721970545,Poor,0,Junior,15858.81,79294.05
+Frank,Brown,35,Finance-Texas,Inactive,2022-04-11,82129.84,-6927589550,Average,0,Senior,20532.46,102662.29999999999
+David,Williams,35,DevOps-Texas,Pending,2024-10-23,95492.61,-6874090379,Good,0,Senior,23873.1525,119365.7625
+Grace,Miller,40,Finance-Illinois,Inactive,2020-04-24,94572.37,-2146296135,Good,0,Senior,23643.0925,118215.4625
+Bob,Garcia,40,Finance-Nevada,Inactive,2023-03-04,118413.05,-7157787111,Poor,0,Senior,29603.2625,148016.3125
+Alice,Jones,30,Admin-Nevada,Pending,2022-08-31,68976.65,-1663651558,Poor,1,Junior,17244.1625,86220.8125
+Eva,Williams,32,Sales-Nevada,Active,2021-01-02,115013.65,-7371470826,Average,0,Junior,28753.4125,143767.0625
+David,Brown,32,Admin-Nevada,Inactive,2020-06-06,70949.38,-2359096055,Poor,1,Junior,17737.345,88686.725
+Grace,Brown,32,HR-Florida,Pending,2020-10-13,105334.87,-7303064420,Average,0,Junior,26333.7175,131668.5875
+Bob,Williams,32,DevOps-California,Active,2020-07-19,80596.18,-2146147682,Good,0,Junior,20149.045,100745.22499999999
+Frank,Brown,32,Sales-Illinois,Inactive,2024-05-03,72846.37,-4201654234,Good,1,Junior,18211.5925,91057.9625
+Heidi,Williams,40,Admin-California,Pending,2022-02-07,80229.36,-6778265959,Excellent,0,Senior,20057.34,100286.7
+Grace,Johnson,25,Sales-California,Active,2023-12-31,55145.47,-8931992549,Good,0,Junior,13786.3675,68931.8375
+Grace,Williams,30,DevOps-Florida,Inactive,2022-01-08,85155.05639558233,-2727516479,Poor,1,Junior,21288.764098895583,106443.82049447791
+Eva,Davis,40,HR-California,Active,2020-09-28,56110.81,-7279103367,Good,0,Senior,14027.7025,70138.5125
+Grace,Williams,25,Cloud Tech-Texas,Inactive,2023-02-09,56514.5,-2963533904,Average,0,Junior,14128.625,70643.125
+Frank,Brown,40,Cloud Tech-California,Inactive,2022-03-05,104541.84,-5044817765,Good,0,Senior,26135.46,130677.29999999999
+David,Garcia,32,Sales-New York,Pending,2022-02-18,61865.12,-5586851275,Excellent,1,Junior,15466.28,77331.40000000001
+Eva,Davis,40,Admin-Texas,Active,2022-06-09,69317.33,-5289286645,Good,0,Senior,17329.3325,86646.6625
+Bob,Brown,35,HR-New York,Pending,2023-07-04,84706.17,-4911110960,Average,0,Senior,21176.5425,105882.7125
+Heidi,Smith,25,Admin-California,Active,2022-03-21,73255.21,-7981789045,Average,0,Junior,18313.8025,91569.01250000001
+Frank,Smith,40,HR-Florida,Pending,2023-05-02,59528.71,-3378613714,Poor,0,Senior,14882.1775,74410.8875
+David,Garcia,40,HR-New York,Inactive,2021-10-15,70401.37,-7660538443,Good,1,Senior,17600.3425,88001.7125
+Heidi,Garcia,32,Admin-California,Inactive,2021-07-28,107154.62,-4630600024,Average,1,Junior,26788.655,133943.275
+Bob,Davis,32,Admin-Illinois,Pending,2021-01-03,97719.88,-8955296385,Excellent,0,Junior,24429.97,122149.85
+Heidi,Johnson,30,Finance-California,Pending,2020-05-21,107327.59,-3960962625,Poor,0,Junior,26831.8975,134159.4875
+Grace,Garcia,40,Admin-Nevada,Inactive,2021-05-10,67687.72,-5826312818,Excellent,1,Senior,16921.93,84609.65
+Grace,Smith,40,Cloud Tech-Florida,Pending,2022-09-08,90757.08,-6482531105,Good,1,Senior,22689.27,113446.35
+Grace,Williams,32,Cloud Tech-California,Pending,2024-07-21,87583.42,-920981959,Good,0,Junior,21895.855,109479.275
+Bob,Brown,25,Admin-Nevada,Pending,2021-12-28,61643.69,-2752334382,Good,1,Junior,15410.9225,77054.6125
+Grace,Smith,35,Finance-Texas,Active,2020-07-20,68111.69,-6404120910,Poor,0,Senior,17027.9225,85139.6125
+David,Smith,40,HR-Florida,Inactive,2024-04-30,97568.88,-7911244210,Average,1,Senior,24392.22,121961.1
+Charlie,Johnson,35,Cloud Tech-Florida,Active,2021-08-28,79118.28,-7536170616,Poor,1,Senior,19779.57,98897.85
+Bob,Davis,30,HR-California,Inactive,2022-07-21,104898.9,-1366572239,Excellent,1,Junior,26224.725,131123.625
+Frank,Davis,40,Cloud Tech-Florida,Pending,2023-11-27,81671.3,-2990155798,Poor,1,Senior,20417.825,102089.125
+Alice,Miller,25,Cloud Tech-California,Pending,2020-08-11,97399.75,-8028413907,Excellent,0,Junior,24349.9375,121749.6875
+David,Johnson,32,Admin-Illinois,Active,2021-11-08,89189.43,-882351304,Poor,1,Junior,22297.3575,111486.78749999999
+David,Williams,40,DevOps-New York,Active,2023-08-04,96011.55,-2312447314,Average,1,Senior,24002.8875,120014.4375
+David,Davis,40,Sales-Florida,Inactive,2020-01-10,99331.49,-8477686341,Excellent,0,Senior,24832.8725,124164.3625
+Bob,Brown,32,Cloud Tech-Illinois,Active,2022-01-19,72818.94,-3461994236,Good,1,Junior,18204.735,91023.675
+Eva,Garcia,40,Sales-Nevada,Inactive,2023-05-07,77204.75,-6769459195,Good,1,Senior,19301.1875,96505.9375
+Bob,Johnson,35,HR-Florida,Pending,2020-12-19,106961.68,-6395517207,Poor,0,Senior,26740.42,133702.09999999998
+Eva,Garcia,32,Sales-Texas,Pending,2020-10-01,71923.0,-4964985600,Good,1,Junior,17980.75,89903.75
+Bob,Smith,30,HR-Nevada,Active,2022-11-12,77192.43,-2562531354,Excellent,0,Junior,19298.1075,96490.53749999999
+Grace,Brown,40,Admin-Florida,Pending,2023-01-05,98540.3,-2510505378,Good,0,Senior,24635.075,123175.375
+Charlie,Brown,32,Admin-Florida,Inactive,2020-10-14,63096.9,-5381649382,Average,0,Junior,15774.225,78871.125
+Alice,Smith,35,Cloud Tech-Florida,Active,2021-02-03,107065.12,-1849196654,Average,0,Senior,26766.28,133831.4
+Heidi,Johnson,40,DevOps-Florida,Inactive,2023-12-25,108792.43,-3307704610,Poor,1,Senior,27198.1075,135990.53749999998
+Bob,Smith,32,Cloud Tech-New York,Inactive,2020-03-07,69239.7,-7295963903,Excellent,0,Junior,17309.925,86549.625
+Charlie,Garcia,40,Sales-Nevada,Inactive,2023-01-30,85756.42,-907426087,Average,1,Senior,21439.105,107195.525
+Eva,Miller,32,HR-Illinois,Active,2024-04-05,100328.62,-501716444,Average,1,Junior,25082.155,125410.775
+Grace,Brown,25,DevOps-Nevada,Active,2021-09-01,111236.69,-5618579063,Excellent,1,Junior,27809.1725,139045.8625
+Eva,Jones,35,Cloud Tech-Florida,Active,2024-05-07,106832.22,-7715910299,Good,1,Senior,26708.055,133540.275
+Frank,Jones,32,DevOps-Florida,Active,2023-06-15,59746.45,-2156321357,Good,1,Junior,14936.6125,74683.0625
+David,Garcia,25,Sales-California,Pending,2021-07-29,91780.04,-40104144,Poor,1,Junior,22945.01,114725.04999999999
+Eva,Williams,35,Sales-California,Pending,2023-10-23,107062.66,-9642297124,Good,1,Senior,26765.665,133828.325
+Grace,Davis,25,HR-Nevada,Active,2023-12-07,110625.52,-2967188396,Excellent,1,Junior,27656.38,138281.9
+Frank,Smith,30,DevOps-Florida,Inactive,2020-10-18,90419.79,-7457314414,Average,1,Junior,22604.9475,113024.73749999999
+Grace,Smith,40,Finance-Texas,Pending,2024-06-15,111608.76,-8331170302,Good,1,Senior,27902.19,139510.94999999998
+Eva,Williams,35,Finance-Florida,Inactive,2023-04-06,50173.12,-7637153987,Poor,0,Senior,12543.28,62716.4
+Bob,Williams,40,DevOps-Nevada,Pending,2022-01-03,109507.44,-5472812355,Good,0,Senior,27376.86,136884.3
+Grace,Garcia,30,Finance-New York,Inactive,2021-07-03,72600.56,-7983631461,Excellent,0,Junior,18150.14,90750.7
+Charlie,Garcia,32,Finance-California,Pending,2024-04-10,53388.65,-4912711306,Poor,1,Junior,13347.1625,66735.8125
+Heidi,Williams,25,Cloud Tech-New York,Inactive,2022-07-23,50047.32,-2407875417,Good,0,Junior,12511.83,62559.15
+David,Brown,30,DevOps-California,Active,2024-11-25,115290.79,-1563268684,Poor,0,Junior,28822.6975,144113.4875
+Frank,Garcia,35,Cloud Tech-California,Pending,2023-08-21,61586.76,-745106633,Excellent,0,Senior,15396.69,76983.45
+Eva,Miller,30,Finance-Nevada,Active,2023-12-12,56662.86,-3629489785,Average,1,Junior,14165.715,70828.575
+Bob,Garcia,30,Sales-New York,Pending,2023-10-24,85155.05639558233,-1031310093,Excellent,1,Junior,21288.764098895583,106443.82049447791
+Frank,Smith,25,Finance-Nevada,Active,2022-09-05,54957.98,-3181439665,Excellent,1,Junior,13739.495,68697.475
+Bob,Garcia,25,HR-California,Inactive,2020-10-07,76790.47,-1347323548,Excellent,1,Junior,19197.6175,95988.0875
+Charlie,Brown,30,Cloud Tech-Illinois,Pending,2020-01-18,92722.35,-4012897431,Excellent,0,Junior,23180.5875,115902.9375
+Frank,Williams,30,DevOps-Nevada,Active,2022-04-23,93125.32,-5122572075,Average,0,Junior,23281.33,116406.65000000001
+David,Smith,25,Cloud Tech-New York,Active,2023-04-22,101100.64,-5024120956,Average,0,Junior,25275.16,126375.8
+Grace,Garcia,35,Admin-New York,Inactive,2023-08-13,55897.41,-9073710093,Poor,0,Senior,13974.3525,69871.76250000001
+Eva,Brown,25,DevOps-California,Active,2022-11-26,92484.88,-3882211456,Good,1,Junior,23121.22,115606.1
+Grace,Miller,35,DevOps-Texas,Active,2022-10-10,77011.99,-7584745704,Average,1,Senior,19252.9975,96264.9875
+Bob,Garcia,32,Cloud Tech-California,Inactive,2020-09-27,77078.68,-4589714801,Average,1,Junior,19269.67,96348.34999999999
+Grace,Brown,35,Sales-Nevada,Active,2024-04-11,82971.02,-6325703964,Good,0,Senior,20742.755,103713.77500000001
+Bob,Miller,25,Sales-Texas,Active,2021-06-20,65102.01,-3136148781,Average,1,Junior,16275.5025,81377.5125
+Grace,Williams,32,HR-Nevada,Pending,2022-10-23,103697.7,-4556964429,Excellent,1,Junior,25924.425,129622.125
+Grace,Garcia,25,DevOps-Illinois,Pending,2023-06-15,60687.63,-9859167953,Excellent,0,Junior,15171.9075,75859.53749999999
+Bob,Miller,32,Admin-New York,Pending,2021-10-31,77351.21,-1072728497,Good,0,Junior,19337.8025,96689.01250000001
+Bob,Smith,35,DevOps-Florida,Pending,2024-09-29,66704.62,-2474140702,Poor,1,Senior,16676.155,83380.775
+Grace,Williams,25,Finance-Illinois,Pending,2020-04-22,71650.3,-4910740649,Poor,1,Junior,17912.575,89562.875
+Charlie,Smith,25,Cloud Tech-Nevada,Active,2023-12-07,50794.54,-425488213,Good,1,Junior,12698.635,63493.175
+Frank,Jones,32,Sales-Nevada,Inactive,2020-12-07,76030.86,-2369143074,Good,1,Junior,19007.715,95038.575
+Eva,Johnson,25,Cloud Tech-California,Inactive,2021-07-11,86669.79,-3666144941,Excellent,1,Junior,21667.4475,108337.23749999999
+Bob,Garcia,40,Finance-Illinois,Inactive,2020-04-23,84972.7,-9659234267,Poor,1,Senior,21243.175,106215.875
+Frank,Miller,30,HR-Texas,Pending,2023-10-12,100594.49,-3441497825,Average,0,Junior,25148.6225,125743.1125
+Alice,Johnson,25,Cloud Tech-New York,Active,2022-08-24,75478.35,-6128758574,Excellent,0,Junior,18869.5875,94347.9375
+Charlie,Johnson,25,Sales-Nevada,Pending,2023-09-04,79355.85,-6766708060,Good,0,Junior,19838.9625,99194.8125
+Grace,Miller,35,HR-Texas,Pending,2022-02-02,58358.07,-2943985297,Poor,1,Senior,14589.5175,72947.5875
+Alice,Williams,30,Admin-Illinois,Active,2022-04-01,54824.85,-9406260786,Average,0,Junior,13706.2125,68531.0625
+Eva,Garcia,35,HR-Texas,Pending,2022-07-24,50557.84,-104159148,Average,1,Senior,12639.46,63197.299999999996
+Eva,Jones,32,Admin-Florida,Inactive,2023-04-26,118030.04,-7501980381,Excellent,1,Junior,29507.51,147537.55
+David,Smith,32,Admin-New York,Active,2022-04-19,51673.72,-8723244078,Poor,0,Junior,12918.43,64592.15
+Alice,Brown,35,Cloud Tech-Nevada,Inactive,2024-10-04,101665.79,-3110291812,Poor,1,Senior,25416.4475,127082.23749999999
+David,Smith,32,Admin-Florida,Inactive,2020-05-02,118079.15,-3170876013,Good,1,Junior,29519.7875,147598.9375
+Eva,Brown,25,Cloud Tech-New York,Pending,2022-04-25,99059.28,-6723849790,Poor,0,Junior,24764.82,123824.1
+Bob,Smith,32,Cloud Tech-Illinois,Active,2023-07-29,107397.4,-6202232882,Poor,0,Junior,26849.35,134246.75
+Alice,Miller,40,DevOps-New York,Active,2021-08-20,68269.37,-7744197545,Excellent,0,Senior,17067.3425,85336.7125
+Grace,Jones,35,HR-Florida,Inactive,2021-04-23,55228.12,-6176620470,Poor,1,Senior,13807.03,69035.15000000001
+Bob,Garcia,30,Cloud Tech-New York,Inactive,2022-08-12,71982.33,-9609409704,Average,0,Junior,17995.5825,89977.9125
+Frank,Brown,30,Finance-California,Inactive,2021-06-26,109673.75,-2774025882,Excellent,0,Junior,27418.4375,137092.1875
+Eva,Garcia,32,Cloud Tech-New York,Inactive,2020-10-30,56384.9,-5868122594,Excellent,1,Junior,14096.225,70481.125
+Frank,Garcia,40,Sales-Texas,Pending,2021-09-04,68211.68,-7244617678,Good,0,Senior,17052.92,85264.59999999999
+Alice,Garcia,40,Finance-Illinois,Pending,2023-01-31,67489.68,-2988425994,Poor,0,Senior,16872.42,84362.09999999999
+Charlie,Davis,25,Cloud Tech-Texas,Active,2020-09-24,63869.31,-9961002310,Good,0,Junior,15967.3275,79836.6375
+Bob,Williams,32,Sales-California,Active,2020-02-14,119801.3,-7753312660,Average,1,Junior,29950.325,149751.625
+Heidi,Smith,30,Cloud Tech-California,Active,2020-03-28,115959.65,-941017589,Excellent,1,Junior,28989.9125,144949.5625
+Grace,Garcia,40,Finance-Texas,Inactive,2023-10-31,79866.48,-2517629832,Excellent,1,Senior,19966.62,99833.09999999999
+Charlie,Smith,35,HR-Florida,Active,2020-03-11,92987.46,-4774332682,Excellent,1,Senior,23246.865,116234.32500000001
+Eva,Garcia,40,Finance-Illinois,Inactive,2020-05-04,56140.51,-1901302055,Average,0,Senior,14035.1275,70175.6375
+Grace,Brown,30,DevOps-Illinois,Active,2023-07-15,119586.11,-9815287338,Average,1,Junior,29896.5275,149482.6375
+Alice,Williams,40,DevOps-California,Inactive,2023-01-20,104700.46,-7855982175,Good,1,Senior,26175.115,130875.57500000001
+Frank,Williams,40,HR-New York,Active,2021-10-15,91798.14,-6191284116,Good,0,Senior,22949.535,114747.675
+Eva,Miller,25,Finance-Illinois,Inactive,2024-04-19,90879.22,-3098503445,Good,0,Junior,22719.805,113599.025
+Charlie,Davis,25,Admin-Nevada,Active,2021-06-29,87358.27,-5124189388,Poor,0,Junior,21839.5675,109197.83750000001
+Alice,Miller,30,Sales-Florida,Inactive,2024-09-14,119407.93,-8469081973,Excellent,1,Junior,29851.9825,149259.91249999998
+David,Miller,32,HR-Nevada,Pending,2022-01-04,113978.6,-56435022,Excellent,1,Junior,28494.65,142473.25
+Frank,Miller,32,Sales-New York,Pending,2021-01-20,108568.78,-8503719904,Good,1,Junior,27142.195,135710.975
+Heidi,Miller,32,HR-New York,Inactive,2020-03-18,56318.02,-1699187239,Excellent,0,Junior,14079.505,70397.525
+David,Miller,25,Sales-Florida,Active,2021-11-10,114252.73,-1078356742,Good,0,Junior,28563.1825,142815.9125
+Charlie,Jones,35,DevOps-New York,Inactive,2020-05-01,51533.9,-3896086,Poor,1,Senior,12883.475,64417.375
+Charlie,Williams,25,Sales-California,Active,2022-02-04,99317.66,-662668216,Poor,0,Junior,24829.415,124147.07500000001
+Bob,Miller,35,HR-California,Active,2020-11-18,101264.64,-1955356032,Average,0,Senior,25316.16,126580.8
+Heidi,Garcia,35,Admin-Nevada,Pending,2023-11-21,112272.02,-1903689002,Poor,0,Senior,28068.005,140340.025
+Frank,Williams,30,DevOps-Illinois,Active,2022-02-13,71477.63,-102724054,Good,1,Junior,17869.4075,89347.0375
+Charlie,Williams,30,DevOps-Texas,Pending,2023-03-19,77412.1,-9342967110,Poor,0,Junior,19353.025,96765.125
+Alice,Johnson,30,Sales-California,Pending,2021-03-28,94775.27,-4837537457,Average,0,Junior,23693.8175,118469.08750000001
+Heidi,Jones,30,HR-Nevada,Active,2021-05-02,74276.71,-4384588104,Excellent,1,Junior,18569.1775,92845.88750000001
+Bob,Miller,35,Finance-Texas,Inactive,2021-03-05,67467.86,-6974132833,Good,1,Senior,16866.965,84334.825
+Eva,Smith,25,DevOps-Texas,Active,2022-03-01,80675.41,-8315203770,Excellent,0,Junior,20168.8525,100844.26250000001
+Charlie,Brown,40,Finance-Florida,Inactive,2023-01-23,76274.33,-704496409,Average,0,Senior,19068.5825,95342.9125
+David,Davis,30,Finance-Texas,Active,2021-08-26,51405.46,-4967066702,Average,1,Junior,12851.365,64256.825
+Bob,Garcia,25,HR-New York,Inactive,2020-11-25,101238.96,-3626804084,Average,1,Junior,25309.74,126548.70000000001
+Bob,Smith,35,Sales-Illinois,Inactive,2023-12-13,52169.52,-954930595,Excellent,0,Senior,13042.38,65211.899999999994
+Charlie,Jones,32,Finance-New York,Active,2020-07-26,73176.62,-6018648768,Excellent,0,Junior,18294.155,91470.775
+Grace,Brown,32,DevOps-Nevada,Pending,2021-06-27,96241.85,-9842673203,Excellent,0,Junior,24060.4625,120302.3125
+Bob,Jones,25,Finance-Illinois,Pending,2024-09-16,84366.38,-4138459608,Excellent,0,Junior,21091.595,105457.975
+Alice,Garcia,40,Cloud Tech-California,Pending,2023-07-04,92015.09,-4544901494,Average,1,Senior,23003.7725,115018.86249999999
+Alice,Williams,30,Admin-Nevada,Inactive,2020-06-16,83149.95,-4277070704,Average,0,Junior,20787.4875,103937.4375
+Grace,Brown,40,Finance-Nevada,Inactive,2020-07-05,94930.65,-7836091497,Good,0,Senior,23732.6625,118663.3125
+Frank,Williams,40,HR-New York,Inactive,2020-04-01,68430.72,-5172444722,Good,1,Senior,17107.68,85538.4
+David,Garcia,35,Sales-Texas,Active,2024-03-20,98752.97,-2290310286,Excellent,0,Senior,24688.2425,123441.2125
+Frank,Smith,32,Finance-Illinois,Active,2023-02-07,54268.86,-9508304404,Poor,1,Junior,13567.215,67836.075
+Grace,Garcia,32,DevOps-Florida,Pending,2024-12-10,66494.94,-8093511870,Poor,0,Junior,16623.735,83118.675
+Grace,Smith,25,Sales-Illinois,Pending,2024-06-27,90003.98,-8133595615,Average,0,Junior,22500.995,112504.97499999999
+Charlie,Brown,25,Finance-New York,Active,2021-03-09,106592.25,-4205955656,Average,1,Junior,26648.0625,133240.3125
+Grace,Brown,25,DevOps-Florida,Active,2024-08-11,93905.83,-4902504289,Average,1,Junior,23476.4575,117382.2875
+Eva,Miller,35,DevOps-Texas,Active,2022-03-05,88945.49,-1935889535,Good,0,Senior,22236.3725,111181.8625
+Eva,Jones,32,Finance-Texas,Pending,2023-06-30,91130.33,-9026113988,Good,0,Junior,22782.5825,113912.9125
+Bob,Miller,40,Admin-New York,Pending,2023-04-19,90787.4,-8681809787,Average,0,Senior,22696.85,113484.25
+Bob,Jones,25,Sales-Texas,Inactive,2024-11-11,87494.34,-7543943534,Average,1,Junior,21873.585,109367.92499999999
+Grace,Miller,35,Finance-Nevada,Inactive,2023-03-17,92627.35,-3751376514,Average,0,Senior,23156.8375,115784.1875
+Eva,Williams,40,Admin-Illinois,Pending,2023-10-26,98556.29,-8815793762,Poor,1,Senior,24639.0725,123195.36249999999
+Frank,Brown,30,Cloud Tech-Nevada,Inactive,2021-07-04,112792.2,-9283692943,Good,1,Junior,28198.05,140990.25
+Eva,Smith,35,HR-Florida,Pending,2023-11-03,56875.22,-5511668296,Poor,0,Senior,14218.805,71094.025
+Charlie,Jones,35,DevOps-Florida,Inactive,2021-07-05,101015.96,-3270216486,Poor,1,Senior,25253.99,126269.95000000001
+Bob,Garcia,30,Finance-New York,Inactive,2024-02-26,83912.22,-1206021287,Average,0,Junior,20978.055,104890.275
+Frank,Jones,25,Sales-New York,Active,2021-09-29,99669.86,-6652683414,Average,0,Junior,24917.465,124587.325
+Alice,Smith,30,Admin-New York,Active,2021-05-25,52314.97,-5999101575,Excellent,0,Junior,13078.7425,65393.7125
+Frank,Miller,30,HR-California,Inactive,2022-10-31,77785.96,-7647229811,Excellent,0,Junior,19446.49,97232.45000000001
+Alice,Jones,30,HR-Florida,Pending,2022-07-02,62430.86,-995765727,Poor,0,Junior,15607.715,78038.575
+Frank,Davis,35,Admin-California,Pending,2024-08-28,98219.54,-9413475097,Good,1,Senior,24554.885,122774.42499999999
+Grace,Williams,25,Admin-Illinois,Active,2024-10-21,65494.58,-8986456521,Average,1,Junior,16373.645,81868.225
+David,Brown,35,DevOps-Florida,Pending,2020-02-11,110524.1,-368499514,Average,0,Senior,27631.025,138155.125
+Alice,Smith,40,Admin-Nevada,Active,2023-05-16,106060.54,-4214477323,Poor,0,Senior,26515.135,132575.675
+Eva,Brown,35,Finance-Florida,Inactive,2022-07-29,67639.91,-4913421387,Excellent,1,Senior,16909.9775,84549.88750000001
+Grace,Davis,32,Cloud Tech-Texas,Pending,2023-09-18,117653.98,-2090883069,Good,1,Junior,29413.495,147067.475
+Eva,Jones,35,DevOps-Texas,Inactive,2020-05-10,73539.86,-5349678273,Excellent,1,Senior,18384.965,91924.825
+Frank,Jones,35,HR-Nevada,Pending,2023-08-27,70915.38,-1176741240,Excellent,1,Senior,17728.845,88644.225
+David,Garcia,25,Sales-Florida,Pending,2021-10-16,97652.9,-5131528546,Excellent,0,Junior,24413.225,122066.125
+Heidi,Davis,35,HR-Florida,Inactive,2022-03-06,101571.25,-8150618537,Excellent,0,Senior,25392.8125,126964.0625
+David,Smith,35,DevOps-Nevada,Active,2023-11-06,87424.46,-32963346,Average,1,Senior,21856.115,109280.57500000001
+Frank,Garcia,32,HR-New York,Pending,2024-11-30,89077.36,-2727423182,Average,0,Junior,22269.34,111346.7
+Heidi,Williams,30,DevOps-California,Pending,2024-07-13,89132.22,-617893205,Excellent,1,Junior,22283.055,111415.275
+Frank,Garcia,25,Admin-California,Active,2024-03-04,111000.26,-4969357823,Good,0,Junior,27750.065,138750.32499999998
+Frank,Johnson,35,HR-Illinois,Inactive,2022-08-07,109584.97,-3477695873,Poor,1,Senior,27396.2425,136981.2125
+Bob,Smith,40,Admin-Illinois,Active,2024-11-11,97648.84,-1314675360,Good,0,Senior,24412.21,122061.04999999999
+Grace,Johnson,25,Admin-New York,Active,2021-12-02,78643.43,-2751562778,Good,1,Junior,19660.8575,98304.28749999999
+Heidi,Davis,30,HR-Nevada,Active,2024-05-14,55656.8,-6304483607,Good,1,Junior,13914.2,69571.0
+Charlie,Miller,35,DevOps-Texas,Active,2022-07-14,69146.95,-5456676639,Excellent,0,Senior,17286.7375,86433.6875
+Charlie,Johnson,32,Admin-Florida,Active,2020-09-22,93013.58,-4735047638,Average,1,Junior,23253.395,116266.975
+Grace,Williams,40,Finance-Florida,Active,2020-03-18,87364.78,-2831995297,Good,0,Senior,21841.195,109205.975
+Alice,Garcia,35,Sales-New York,Active,2023-10-17,50288.67,-61558107,Excellent,0,Senior,12572.1675,62860.837499999994
+David,Miller,35,HR-New York,Active,2022-02-24,85233.55,-3583286341,Good,1,Senior,21308.3875,106541.9375
+Bob,Garcia,25,HR-California,Inactive,2024-01-30,86420.19,-5563830007,Good,0,Junior,21605.0475,108025.2375
+Grace,Johnson,30,HR-Florida,Inactive,2024-03-16,63189.82,-1867024402,Excellent,0,Junior,15797.455,78987.275
+Grace,Garcia,25,Admin-New York,Pending,2020-09-25,64783.32,-3041662410,Average,0,Junior,16195.83,80979.15
+Charlie,Davis,25,HR-Nevada,Pending,2024-06-10,52615.44,-1860089218,Average,0,Junior,13153.86,65769.3
+Eva,Miller,32,Sales-Texas,Pending,2020-04-08,96337.89,-6394568043,Poor,0,Junior,24084.4725,120422.3625
+Alice,Davis,25,DevOps-Texas,Inactive,2022-06-28,76617.76,-7314976460,Excellent,1,Junior,19154.44,95772.2
+Heidi,Johnson,30,Admin-Nevada,Pending,2023-07-14,50651.32,-3684748835,Poor,0,Junior,12662.83,63314.15
+Bob,Davis,32,HR-Illinois,Pending,2023-12-06,59601.45,-765817389,Poor,0,Junior,14900.3625,74501.8125
+Bob,Williams,32,DevOps-Illinois,Active,2021-08-01,57980.88,-6375791451,Poor,0,Junior,14495.22,72476.09999999999
+David,Johnson,32,Admin-California,Pending,2021-02-17,75054.53,-1182379311,Average,0,Junior,18763.6325,93818.1625
+Charlie,Johnson,25,Sales-Florida,Active,2023-11-10,115318.7,-6978930745,Excellent,0,Junior,28829.675,144148.375
+Alice,Johnson,25,DevOps-Texas,Active,2024-09-06,90190.69,-4520599603,Poor,1,Junior,22547.6725,112738.3625
+Bob,Smith,32,Cloud Tech-Nevada,Pending,2020-07-26,113334.56,-3878753576,Excellent,0,Junior,28333.64,141668.2
+Heidi,Garcia,35,HR-Florida,Active,2020-07-23,106922.49,-8811616201,Excellent,1,Senior,26730.6225,133653.11250000002
+Eva,Smith,35,DevOps-California,Inactive,2024-02-21,58113.07,-8123710671,Average,1,Senior,14528.2675,72641.3375
+Alice,Smith,25,Admin-Nevada,Pending,2020-12-15,73006.26,-8728660415,Poor,1,Junior,18251.565,91257.825
+Eva,Williams,25,HR-California,Active,2020-08-21,78054.43,-4485959223,Poor,1,Junior,19513.6075,97568.03749999999
+Eva,Miller,40,DevOps-Florida,Inactive,2023-08-21,112028.67,-8395894772,Excellent,0,Senior,28007.1675,140035.8375
+Charlie,Garcia,25,Admin-Texas,Inactive,2023-04-24,83787.24,-5228705621,Good,1,Junior,20946.81,104734.05
+Heidi,Davis,30,Sales-Florida,Inactive,2023-06-06,52017.14,-7104331874,Average,1,Junior,13004.285,65021.425
+Charlie,Jones,40,Finance-Texas,Inactive,2022-06-21,53218.06,-1097921582,Average,0,Senior,13304.515,66522.575
+Frank,Johnson,25,DevOps-Nevada,Pending,2024-04-20,102053.67,-5034469458,Average,0,Junior,25513.4175,127567.0875
+David,Davis,35,Sales-Illinois,Pending,2023-12-05,93276.73,-6488319212,Average,0,Senior,23319.1825,116595.91249999999
+David,Johnson,40,HR-Nevada,Pending,2023-08-06,76941.36,-4249128964,Poor,1,Senior,19235.34,96176.7
+Alice,Williams,25,DevOps-New York,Pending,2024-10-04,82850.23,-9994973202,Poor,0,Junior,20712.5575,103562.78749999999
+Charlie,Johnson,25,Finance-California,Active,2021-11-08,117910.15,-3192227050,Good,0,Junior,29477.5375,147387.6875
+David,Smith,32,DevOps-Florida,Inactive,2024-07-31,66450.0,-287675480,Average,1,Junior,16612.5,83062.5
+Heidi,Garcia,25,Finance-Florida,Inactive,2020-08-31,118646.95,-3866675484,Average,0,Junior,29661.7375,148308.6875
+Alice,Jones,25,Finance-Florida,Active,2023-02-15,88436.92,-8193242686,Excellent,0,Junior,22109.23,110546.15
+Eva,Brown,32,Sales-New York,Pending,2023-10-07,81934.55,-7418652056,Poor,0,Junior,20483.6375,102418.1875
+Alice,Johnson,30,Finance-California,Pending,2024-04-20,93383.06,-5639836519,Average,0,Junior,23345.765,116728.825
+Frank,Davis,40,Cloud Tech-Texas,Pending,2021-03-30,50153.79,-3758309450,Good,1,Senior,12538.4475,62692.2375
+Eva,Smith,32,Sales-California,Pending,2020-08-05,53204.47,-5480940475,Good,0,Junior,13301.1175,66505.5875
+Charlie,Brown,40,Cloud Tech-California,Pending,2021-02-05,63128.04,-440907976,Poor,0,Senior,15782.01,78910.05
+Grace,Jones,30,Finance-New York,Pending,2021-11-23,57543.6,-2781050921,Good,1,Junior,14385.9,71929.5
+Bob,Brown,40,Finance-Nevada,Pending,2022-10-29,59424.52,-2161070517,Good,0,Senior,14856.13,74280.65
+Alice,Smith,32,Finance-Illinois,Inactive,2022-11-07,104675.7,-4390552957,Poor,1,Junior,26168.925,130844.625
+Charlie,Garcia,30,Cloud Tech-Florida,Pending,2023-05-14,92431.25,-660138240,Average,0,Junior,23107.8125,115539.0625
+Grace,Garcia,40,Sales-Nevada,Active,2021-07-14,77850.9,-2704938619,Average,1,Senior,19462.725,97313.625
+Eva,Miller,40,Admin-New York,Inactive,2023-05-18,99001.0,-4485157918,Good,1,Senior,24750.25,123751.25
+Eva,Garcia,32,HR-Nevada,Pending,2023-02-07,94280.83,-7111212589,Good,1,Junior,23570.2075,117851.0375
+Eva,Miller,35,DevOps-New York,Pending,2023-08-24,118262.56,-2035713431,Average,1,Senior,29565.64,147828.2
+Frank,Brown,25,HR-Illinois,Inactive,2023-04-08,89944.67,-4064242955,Poor,0,Junior,22486.1675,112430.8375
+Grace,Williams,32,HR-Florida,Active,2022-12-06,57452.93,-3343244740,Good,1,Junior,14363.2325,71816.1625
+Alice,Davis,25,Admin-California,Active,2021-08-09,97837.32,-7595587208,Excellent,0,Junior,24459.33,122296.65000000001
+Alice,Davis,35,Admin-Illinois,Active,2022-01-04,106981.84,-6289365434,Poor,1,Senior,26745.46,133727.3
+David,Brown,32,Finance-New York,Pending,2024-05-25,105778.36,-8841834373,Good,1,Junior,26444.59,132222.95
+Alice,Johnson,40,Finance-Florida,Pending,2021-10-02,117608.32,-182727954,Good,1,Senior,29402.08,147010.40000000002
+Eva,Johnson,30,Sales-Florida,Active,2023-07-21,99324.03,-9690515025,Excellent,0,Junior,24831.0075,124155.0375
+David,Garcia,30,HR-Florida,Active,2023-10-30,55212.83,-7551254277,Excellent,1,Junior,13803.2075,69016.0375
+Bob,Davis,40,Cloud Tech-Florida,Inactive,2023-02-13,68496.77,-2079799666,Average,0,Senior,17124.1925,85620.96250000001
+Eva,Davis,25,HR-Florida,Pending,2020-11-13,52795.84,-3459576402,Poor,0,Junior,13198.96,65994.79999999999
+Alice,Miller,32,DevOps-California,Inactive,2024-06-05,90087.39,-8166496901,Poor,0,Junior,22521.8475,112609.2375
+Frank,Williams,32,Admin-New York,Pending,2020-05-19,105038.08,-8249839224,Average,0,Junior,26259.52,131297.6
+Grace,Smith,25,HR-New York,Active,2023-09-20,73231.85,-142576269,Poor,0,Junior,18307.9625,91539.8125
+David,Johnson,32,Sales-Florida,Pending,2024-08-13,102649.36,-2324412335,Poor,0,Junior,25662.34,128311.7
+Bob,Davis,35,Finance-New York,Pending,2023-06-10,114302.51,-1328507250,Poor,0,Senior,28575.6275,142878.13749999998
+Alice,Miller,35,Finance-Texas,Inactive,2021-06-09,87816.61,-7863767315,Poor,0,Senior,21954.1525,109770.7625
+Frank,Jones,32,Sales-Florida,Inactive,2020-03-30,70750.38,-2526546967,Poor,0,Junior,17687.595,88437.975
+Frank,Miller,32,Cloud Tech-Texas,Active,2024-05-02,85155.05639558233,-1579039234,Excellent,1,Junior,21288.764098895583,106443.82049447791
+Bob,Johnson,30,DevOps-Nevada,Active,2024-11-06,97978.36,-5580996131,Poor,1,Junior,24494.59,122472.95
+David,Johnson,32,DevOps-Nevada,Inactive,2023-08-17,107172.8,-7303461561,Excellent,1,Junior,26793.2,133966.0
+Charlie,Miller,25,Finance-Nevada,Inactive,2020-03-18,56126.46,-6244670461,Poor,1,Junior,14031.615,70158.075
+Eva,Smith,32,Cloud Tech-Illinois,Active,2021-06-13,78534.29,-2681715159,Average,1,Junior,19633.5725,98167.86249999999
+Grace,Brown,40,HR-Texas,Inactive,2023-10-10,85155.05639558233,-2529867075,Good,0,Senior,21288.764098895583,106443.82049447791
+Bob,Johnson,32,Cloud Tech-Nevada,Active,2022-01-02,114963.34,-6046419784,Excellent,0,Junior,28740.835,143704.175
+Eva,Miller,32,Cloud Tech-California,Inactive,2022-02-20,77657.93,-7585126860,Poor,0,Junior,19414.4825,97072.41249999999
+Heidi,Davis,30,Sales-New York,Active,2024-03-09,77369.48,-2059438975,Average,0,Junior,19342.37,96711.84999999999
+Eva,Miller,30,HR-Nevada,Pending,2023-08-19,76119.14,-740177508,Good,0,Junior,19029.785,95148.925
+Charlie,Williams,25,Cloud Tech-Texas,Pending,2023-05-06,77585.72,-5465408423,Excellent,0,Junior,19396.43,96982.15
+Bob,Brown,35,Admin-Nevada,Pending,2024-01-26,74069.62,-5607540914,Good,0,Senior,18517.405,92587.025
+Charlie,Jones,30,Admin-New York,Pending,2024-09-05,67691.92,-863218121,Average,1,Junior,16922.98,84614.9
+Alice,Smith,32,Finance-Nevada,Pending,2020-05-29,70345.69,-7645793896,Excellent,1,Junior,17586.4225,87932.1125
+Bob,Garcia,30,DevOps-Illinois,Inactive,2021-11-08,74999.69,-155029167,Good,1,Junior,18749.9225,93749.6125
+David,Jones,25,HR-Illinois,Active,2021-01-31,72245.02,-1546602415,Poor,1,Junior,18061.255,90306.27500000001
+Eva,Brown,32,Admin-Illinois,Pending,2022-01-16,106538.98,-1394498829,Excellent,0,Junior,26634.745,133173.725
+Charlie,Brown,25,HR-New York,Active,2023-12-29,101787.14,-5973642479,Good,0,Junior,25446.785,127233.925
+Frank,Brown,30,DevOps-Nevada,Inactive,2024-12-02,83596.78,-9624406305,Average,0,Junior,20899.195,104495.975
+Eva,Jones,40,Sales-Texas,Active,2023-08-15,92463.94,-2447951329,Average,1,Senior,23115.985,115579.925
+Charlie,Davis,32,Admin-California,Pending,2024-12-20,93863.32,-5319497968,Excellent,0,Junior,23465.83,117329.15000000001
+Alice,Brown,32,DevOps-Texas,Pending,2023-03-31,78359.41,-5867805554,Good,0,Junior,19589.8525,97949.26250000001
+Alice,Miller,32,HR-Illinois,Pending,2022-08-24,95773.57,-7277382645,Excellent,0,Junior,23943.3925,119716.96250000001
+Grace,Jones,30,Sales-Nevada,Inactive,2020-10-01,82529.08,-917851384,Excellent,1,Junior,20632.27,103161.35
+Grace,Garcia,35,Sales-Texas,Pending,2021-05-04,109358.73,-4457702991,Good,0,Senior,27339.6825,136698.4125
+Charlie,Brown,32,Admin-Florida,Active,2021-01-01,89645.01,-9596604872,Good,1,Junior,22411.2525,112056.2625
+Charlie,Miller,40,HR-Texas,Active,2024-04-08,84134.95,-6826911632,Poor,1,Senior,21033.7375,105168.6875
+Frank,Davis,30,Cloud Tech-Nevada,Active,2022-11-26,113540.83,-1942268652,Good,1,Junior,28385.2075,141926.0375
+Heidi,Williams,40,Cloud Tech-Texas,Pending,2021-10-25,57225.75,-6945515887,Average,1,Senior,14306.4375,71532.1875
+Eva,Davis,35,Sales-Illinois,Pending,2020-12-22,76366.17,-6367747225,Excellent,0,Senior,19091.5425,95457.7125
+Bob,Garcia,32,HR-Florida,Active,2022-11-23,78408.95,-4085721695,Excellent,1,Junior,19602.2375,98011.1875
+Frank,Brown,40,Finance-Illinois,Active,2022-10-24,111742.4,-6630932997,Average,1,Senior,27935.6,139678.0
+David,Garcia,25,Sales-Nevada,Inactive,2021-03-09,60516.83,-1996059328,Good,0,Junior,15129.2075,75646.0375
+Bob,Jones,30,Finance-California,Pending,2020-08-20,83706.17,-7150968831,Average,0,Junior,20926.5425,104632.7125
+David,Johnson,32,Admin-Nevada,Inactive,2020-02-15,67056.92,-7532735240,Average,1,Junior,16764.23,83821.15
+Charlie,Brown,30,DevOps-Illinois,Active,2024-12-29,90058.85,-397739731,Poor,0,Junior,22514.7125,112573.5625
+Eva,Johnson,30,Sales-Florida,Pending,2023-02-28,94633.59,-7819523709,Average,1,Junior,23658.3975,118291.98749999999
+Eva,Miller,25,Admin-Florida,Pending,2022-08-23,110711.17,-687616480,Excellent,1,Junior,27677.7925,138388.9625
+Grace,Williams,32,Admin-Illinois,Active,2023-06-30,96175.41,-9807704604,Average,1,Junior,24043.8525,120219.26250000001
+Frank,Smith,40,Sales-Illinois,Active,2021-04-15,76474.79,-6876112490,Excellent,1,Senior,19118.6975,95593.48749999999
+Alice,Garcia,30,Sales-Illinois,Pending,2022-05-09,107855.99,-2565237340,Excellent,0,Junior,26963.9975,134819.98750000002
+Charlie,Davis,40,Sales-Illinois,Active,2024-12-02,104870.78,-5177345474,Excellent,1,Senior,26217.695,131088.475
+Bob,Williams,25,Finance-Nevada,Active,2023-05-20,85155.05639558233,-7494902283,Good,0,Junior,21288.764098895583,106443.82049447791
+Grace,Brown,32,Finance-California,Active,2023-11-29,87087.16,-359544293,Poor,0,Junior,21771.79,108858.95000000001
+Heidi,Johnson,40,HR-Illinois,Pending,2024-04-08,108603.34,-7742229463,Excellent,0,Senior,27150.835,135754.175
+Grace,Davis,30,HR-Florida,Active,2024-10-25,55867.23,-3039429044,Excellent,0,Junior,13966.8075,69834.0375
+Grace,Johnson,35,Admin-Texas,Pending,2024-03-02,105259.57,-8867925297,Good,1,Senior,26314.8925,131574.46250000002
+Bob,Jones,32,Cloud Tech-Florida,Pending,2021-02-24,98143.67,-5856728726,Excellent,0,Junior,24535.9175,122679.5875
+Frank,Johnson,25,Admin-Florida,Pending,2023-04-13,67754.29,-6015343323,Average,1,Junior,16938.5725,84692.86249999999
+Grace,Jones,32,HR-Illinois,Inactive,2023-10-25,77821.79,-9135779082,Average,0,Junior,19455.4475,97277.23749999999
+Heidi,Miller,30,HR-Illinois,Pending,2022-09-17,67764.44,-3506158147,Poor,0,Junior,16941.11,84705.55
+Frank,Davis,40,DevOps-New York,Pending,2020-08-31,102346.99,-8810798333,Excellent,1,Senior,25586.7475,127933.7375
+Charlie,Davis,25,Admin-Illinois,Inactive,2024-05-28,73690.65,-2337209483,Good,1,Junior,18422.6625,92113.3125
+Alice,Smith,30,Finance-Nevada,Active,2024-07-05,56376.2,-1312840332,Average,1,Junior,14094.05,70470.25
+Grace,Brown,25,Cloud Tech-California,Active,2022-01-29,55602.78,-9977180512,Good,0,Junior,13900.695,69503.475
+Grace,Jones,40,Sales-Nevada,Pending,2021-08-09,99812.41,-7171731892,Good,0,Senior,24953.1025,124765.51250000001
+Charlie,Smith,40,Finance-Texas,Active,2024-10-07,95981.9,-9749096172,Average,1,Senior,23995.475,119977.375
+Eva,Johnson,30,Cloud Tech-Illinois,Pending,2022-11-22,98891.48,-9970469471,Good,1,Junior,24722.87,123614.34999999999
+Alice,Johnson,35,Admin-Nevada,Active,2020-11-18,56079.0,-5878444834,Average,1,Senior,14019.75,70098.75
+Grace,Smith,35,DevOps-Florida,Inactive,2023-04-15,85155.05639558233,-4884712704,Good,1,Senior,21288.764098895583,106443.82049447791
+Bob,Davis,25,Sales-California,Pending,2024-08-26,89137.97,-8772216416,Average,0,Junior,22284.4925,111422.4625
+Frank,Johnson,35,Admin-Illinois,Active,2022-07-20,115079.97,-5823133483,Excellent,1,Senior,28769.9925,143849.9625
+Eva,Garcia,30,Finance-Illinois,Active,2023-02-18,55067.02,-5871493924,Poor,1,Junior,13766.755,68833.775
+Bob,Miller,32,HR-Illinois,Pending,2021-05-27,98593.43,-2362292586,Average,1,Junior,24648.3575,123241.78749999999
+Heidi,Miller,30,HR-Florida,Pending,2022-08-01,112756.67,-9643474523,Average,1,Junior,28189.1675,140945.8375
+Heidi,Garcia,25,HR-Texas,Inactive,2023-07-21,105205.92,-5557469659,Poor,0,Junior,26301.48,131507.4
+David,Smith,35,Finance-California,Pending,2023-01-02,50680.62,-6065274032,Average,1,Senior,12670.155,63350.775
+David,Garcia,35,Cloud Tech-Florida,Pending,2024-03-13,107475.23,-4450566587,Average,0,Senior,26868.8075,134344.0375
+Charlie,Jones,40,HR-California,Active,2023-03-20,68835.3,-3398741131,Good,1,Senior,17208.825,86044.125
+David,Jones,40,DevOps-New York,Active,2024-02-15,66943.96,-5797067348,Poor,1,Senior,16735.99,83679.95000000001
+David,Smith,30,Admin-Illinois,Inactive,2020-11-15,104525.69,-9601054856,Excellent,0,Junior,26131.4225,130657.1125
+Bob,Garcia,40,Sales-Texas,Pending,2020-03-27,109360.74,-4172156228,Average,1,Senior,27340.185,136700.92500000002
+Frank,Jones,40,Sales-California,Inactive,2021-01-09,118907.63,-4938173597,Poor,0,Senior,29726.9075,148634.5375
+Eva,Davis,40,Admin-Illinois,Active,2020-04-20,86801.48,-4884021556,Good,0,Senior,21700.37,108501.84999999999
+Alice,Garcia,32,HR-Florida,Pending,2024-05-08,62236.03,-3257375533,Excellent,1,Junior,15559.0075,77795.0375
+Heidi,Davis,35,DevOps-Texas,Active,2023-10-12,64752.67,-4902166669,Poor,0,Senior,16188.1675,80940.8375
+Frank,Jones,35,Sales-California,Active,2023-01-28,68399.43,-8085096084,Excellent,0,Senior,17099.8575,85499.28749999999
+Frank,Miller,35,Admin-Florida,Inactive,2021-03-07,79336.51,-8749511917,Excellent,0,Senior,19834.1275,99170.6375
+Frank,Jones,40,HR-Florida,Active,2023-03-16,59179.74,-1828197930,Excellent,0,Senior,14794.935,73974.675
+David,Davis,25,DevOps-California,Active,2023-02-11,80255.31,-6477251294,Average,0,Junior,20063.8275,100319.1375
+Charlie,Williams,30,Finance-Texas,Active,2022-05-13,84971.85,-7860694095,Average,0,Junior,21242.9625,106214.8125
+Frank,Brown,40,HR-California,Pending,2024-10-24,89748.42,-35624394,Good,0,Senior,22437.105,112185.525
+Charlie,Johnson,25,Admin-California,Inactive,2024-09-14,94090.35,-8739592322,Good,0,Junior,23522.5875,117612.9375
+Frank,Garcia,35,HR-California,Pending,2023-02-15,115229.12,-4210890284,Poor,1,Senior,28807.28,144036.4
+Alice,Williams,40,Cloud Tech-California,Pending,2023-05-25,63927.07,-1553334263,Good,1,Senior,15981.7675,79908.8375
+Charlie,Jones,35,HR-California,Pending,2022-11-11,84124.56,-3350271606,Excellent,0,Senior,21031.14,105155.7
+Bob,Miller,40,Sales-California,Inactive,2023-07-17,116961.61,-3607763368,Excellent,1,Senior,29240.4025,146202.0125
+Frank,Smith,40,DevOps-Illinois,Pending,2022-04-08,109423.05,-1128981230,Average,0,Senior,27355.7625,136778.8125
+Charlie,Jones,35,Admin-California,Inactive,2023-08-30,70394.94,-7955633184,Excellent,0,Senior,17598.735,87993.675
+Grace,Miller,35,Finance-California,Pending,2023-04-17,86465.5,-7481700665,Poor,1,Senior,21616.375,108081.875
+Charlie,Brown,30,Cloud Tech-New York,Pending,2021-04-25,96341.58,-1554164315,Excellent,0,Junior,24085.395,120426.975
+Bob,Jones,30,Admin-Florida,Active,2020-07-14,54465.47,-7045023289,Excellent,0,Junior,13616.3675,68081.8375
+Alice,Davis,25,Finance-Illinois,Active,2020-07-31,68371.66,-2822700933,Poor,0,Junior,17092.915,85464.57500000001
+Grace,Smith,35,Admin-New York,Pending,2021-08-04,81021.23,-5962622821,Good,0,Senior,20255.3075,101276.53749999999
+Charlie,Miller,25,Cloud Tech-Nevada,Inactive,2024-10-28,114069.07,-5120734653,Good,1,Junior,28517.2675,142586.33750000002
+Heidi,Miller,32,HR-Illinois,Inactive,2020-10-03,117867.96,-9500507025,Poor,0,Junior,29466.99,147334.95
+Charlie,Miller,32,Sales-Florida,Pending,2024-03-13,94509.58,-869822104,Average,0,Junior,23627.395,118136.975
+Eva,Brown,35,Finance-Illinois,Active,2024-07-06,56268.78,-3161177686,Excellent,0,Senior,14067.195,70335.975
+Grace,Jones,35,Admin-California,Active,2020-01-01,86632.14,-2904774257,Poor,1,Senior,21658.035,108290.175
+Charlie,Brown,35,HR-Florida,Pending,2020-01-18,98143.9,-5917793237,Excellent,0,Senior,24535.975,122679.875
+Heidi,Garcia,35,Cloud Tech-Florida,Inactive,2023-05-07,85155.05639558233,-2231164912,Average,1,Senior,21288.764098895583,106443.82049447791
+Frank,Johnson,30,Finance-Illinois,Inactive,2022-03-19,67492.73,-3424579888,Excellent,1,Junior,16873.1825,84365.91249999999
+Grace,Johnson,40,Admin-California,Active,2022-05-14,93772.61,-4256529059,Poor,0,Senior,23443.1525,117215.7625
+Eva,Garcia,35,DevOps-Nevada,Pending,2024-07-14,68817.54,-3202032649,Excellent,0,Senior,17204.385,86021.92499999999
+Bob,Jones,30,Admin-California,Active,2023-07-28,81874.01,-9775396736,Good,1,Junior,20468.5025,102342.5125
+Heidi,Davis,30,HR-Texas,Active,2020-04-11,117880.14,-9487148551,Average,0,Junior,29470.035,147350.175
+Bob,Brown,35,HR-New York,Pending,2022-06-16,100897.49,-4578715840,Average,1,Senior,25224.3725,126121.8625
+Charlie,Smith,25,Finance-New York,Inactive,2022-05-10,71810.37,-5608213710,Average,1,Junior,17952.5925,89762.9625
+Frank,Miller,40,DevOps-Texas,Inactive,2020-06-13,109048.24,-8425476817,Poor,0,Senior,27262.06,136310.30000000002
+Alice,Miller,35,Finance-Texas,Pending,2022-08-20,62712.26,-2683230357,Average,0,Senior,15678.065,78390.325
+Eva,Jones,40,Cloud Tech-Texas,Pending,2021-05-24,76935.85,-9298808582,Good,1,Senior,19233.9625,96169.8125
+David,Davis,25,Admin-Florida,Pending,2024-04-27,56577.22,-8252129327,Poor,1,Junior,14144.305,70721.525
+David,Johnson,40,Finance-Nevada,Inactive,2021-10-23,61102.8,-9634064685,Good,1,Senior,15275.7,76378.5
+Bob,Johnson,35,Finance-Nevada,Inactive,2021-02-10,75229.87,-7752401483,Excellent,1,Senior,18807.4675,94037.3375
+David,Miller,25,Admin-Nevada,Inactive,2021-10-26,51054.74,-3991062271,Excellent,0,Junior,12763.685,63818.424999999996
+Bob,Jones,40,Admin-Texas,Active,2023-04-05,104843.27,-3626693350,Excellent,0,Senior,26210.8175,131054.08750000001
+Charlie,Brown,35,Cloud Tech-New York,Active,2022-10-20,56398.11,-3426192371,Excellent,0,Senior,14099.5275,70497.6375
+Alice,Johnson,25,HR-Nevada,Active,2023-12-07,87544.73,-4501848196,Good,0,Junior,21886.1825,109430.91249999999
+Heidi,Brown,30,HR-Illinois,Pending,2024-03-29,74312.24,-3741897214,Poor,0,Junior,18578.06,92890.3
+David,Davis,25,DevOps-Florida,Inactive,2024-01-23,59431.25,-4064176926,Poor,1,Junior,14857.8125,74289.0625
+Heidi,Johnson,40,Sales-California,Pending,2023-11-28,84306.44,-4381199536,Average,0,Senior,21076.61,105383.05
+Frank,Johnson,35,DevOps-Florida,Inactive,2024-11-11,108194.47,-6601444855,Good,0,Senior,27048.6175,135243.0875
+Charlie,Williams,25,Sales-New York,Inactive,2021-08-28,107359.3,-4510173972,Excellent,0,Junior,26839.825,134199.125
+Heidi,Johnson,25,DevOps-Illinois,Inactive,2024-02-11,85155.05639558233,-9641789968,Good,0,Junior,21288.764098895583,106443.82049447791
+Frank,Garcia,32,Admin-California,Pending,2020-05-09,96080.26,-8609191910,Average,0,Junior,24020.065,120100.325
+Grace,Smith,30,Sales-Nevada,Inactive,2024-04-17,88602.75,-3599660576,Average,1,Junior,22150.6875,110753.4375
+Frank,Garcia,40,DevOps-California,Active,2020-07-16,86624.04,-9806603919,Good,1,Senior,21656.01,108280.04999999999
+Charlie,Jones,30,Cloud Tech-New York,Active,2022-09-21,63413.16,-5146074554,Good,1,Junior,15853.29,79266.45000000001
+Grace,Jones,40,Sales-Illinois,Pending,2023-04-23,67915.7,-3470574237,Good,0,Senior,16978.925,84894.625
+Bob,Brown,25,Admin-Nevada,Inactive,2024-12-27,108245.44,-8565271558,Poor,1,Junior,27061.36,135306.8
+Alice,Garcia,35,Sales-Nevada,Inactive,2024-08-10,75834.81,-8354116596,Excellent,1,Senior,18958.7025,94793.5125
+Eva,Garcia,32,Cloud Tech-Nevada,Active,2024-09-04,71273.32,-2634755751,Good,0,Junior,17818.33,89091.65000000001
+Bob,Garcia,25,DevOps-New York,Pending,2022-02-28,63262.23,-2501394883,Good,0,Junior,15815.5575,79077.7875
+David,Davis,32,DevOps-New York,Pending,2024-03-14,89069.91,-8826913118,Good,0,Junior,22267.4775,111337.38750000001
+Frank,Johnson,40,DevOps-Nevada,Inactive,2024-12-13,57287.17,-6425856260,Average,1,Senior,14321.7925,71608.9625
+Grace,Smith,32,HR-Nevada,Active,2022-12-29,119890.35,-4991537037,Average,1,Junior,29972.5875,149862.9375
+Frank,Brown,35,Sales-California,Inactive,2022-04-24,103492.91,-2407333372,Poor,0,Senior,25873.2275,129366.13750000001
+Frank,Garcia,32,Admin-Illinois,Pending,2021-03-14,76254.42,-2043097767,Excellent,0,Junior,19063.605,95318.025
+Eva,Garcia,35,Finance-Florida,Inactive,2020-01-01,100841.93,-8936289695,Poor,1,Senior,25210.4825,126052.41249999999
+Alice,Williams,32,Admin-California,Active,2021-09-07,118907.61,-4546553584,Excellent,1,Junior,29726.9025,148634.5125
+Frank,Brown,25,DevOps-California,Pending,2022-11-13,88942.62,-1253892186,Average,0,Junior,22235.655,111178.275
+Charlie,Garcia,25,Cloud Tech-Florida,Inactive,2020-11-15,59688.57,-8519358373,Average,0,Junior,14922.1425,74610.7125
+David,Brown,30,HR-California,Active,2023-03-14,77985.88,-9079779611,Average,1,Junior,19496.47,97482.35
+Bob,Johnson,35,Finance-New York,Inactive,2024-08-18,112931.69,-878057214,Poor,0,Senior,28232.9225,141164.6125
+Bob,Williams,32,DevOps-California,Active,2024-02-05,106583.88,-1494097625,Good,1,Junior,26645.97,133229.85
+Alice,Brown,35,HR-Florida,Inactive,2024-11-12,58437.84,-3748453985,Good,1,Senior,14609.46,73047.29999999999
+Alice,Smith,40,Cloud Tech-California,Pending,2020-03-25,72352.16,-2895090590,Average,1,Senior,18088.04,90440.20000000001
+Frank,Smith,32,DevOps-New York,Active,2020-04-13,97154.47,-1918623391,Good,1,Junior,24288.6175,121443.0875
+Heidi,Jones,32,Sales-Illinois,Active,2021-03-30,80235.5,-2071511695,Good,0,Junior,20058.875,100294.375
+Charlie,Williams,30,HR-Texas,Inactive,2023-03-16,102172.05,-6672521451,Poor,0,Junior,25543.0125,127715.0625
+Eva,Williams,25,Finance-Illinois,Inactive,2024-05-03,98850.94,-6471246334,Excellent,1,Junior,24712.735,123563.675
+Heidi,Jones,32,Admin-Florida,Inactive,2023-08-28,89993.15,-1571840907,Average,1,Junior,22498.2875,112491.4375
+David,Brown,30,Cloud Tech-California,Inactive,2021-10-24,97931.66,-512080055,Average,1,Junior,24482.915,122414.57500000001
+Bob,Williams,40,Finance-California,Inactive,2021-01-25,72451.69,-4099512396,Poor,1,Senior,18112.9225,90564.6125
+Alice,Smith,35,Admin-California,Pending,2024-08-09,119311.14,-2835129591,Poor,1,Senior,29827.785,149138.925
+Charlie,Smith,40,Cloud Tech-New York,Active,2023-11-04,76167.46,-7282709080,Good,0,Senior,19041.865,95209.32500000001
+Bob,Garcia,25,DevOps-Texas,Active,2023-06-25,114871.08,-4415298216,Average,0,Junior,28717.77,143588.85
+Eva,Johnson,25,HR-Nevada,Active,2021-09-16,81504.31,-3929578670,Excellent,0,Junior,20376.0775,101880.3875
+David,Williams,32,Admin-New York,Pending,2022-12-07,102524.86,-8153523735,Poor,0,Junior,25631.215,128156.075
+Charlie,Brown,25,Finance-Illinois,Pending,2022-12-14,53043.74,-507918157,Excellent,1,Junior,13260.935,66304.675
+Eva,Jones,30,DevOps-Illinois,Inactive,2020-04-18,82547.26,-9988683451,Excellent,1,Junior,20636.815,103184.075
+Bob,Jones,40,DevOps-California,Pending,2024-10-11,113900.81,-7346666169,Average,1,Senior,28475.2025,142376.0125
+Bob,Brown,25,HR-Nevada,Inactive,2021-04-18,118585.5,-7158796473,Average,1,Junior,29646.375,148231.875
+Bob,Davis,35,Finance-Illinois,Pending,2020-06-29,63049.22,-803149981,Poor,1,Senior,15762.305,78811.525
+Heidi,Miller,32,DevOps-Texas,Active,2021-05-21,114558.91,-5080046357,Average,0,Junior,28639.7275,143198.6375
+Heidi,Johnson,40,DevOps-New York,Active,2021-12-11,97901.79,-688285030,Average,1,Senior,24475.4475,122377.23749999999
+Eva,Jones,30,Sales-California,Active,2023-07-05,68037.56,-7235137398,Average,0,Junior,17009.39,85046.95
+Alice,Williams,32,HR-New York,Active,2021-11-30,112802.27,-63140351,Excellent,0,Junior,28200.5675,141002.8375
+Bob,Johnson,40,Sales-Nevada,Pending,2024-11-22,93786.72,-6356022938,Poor,0,Senior,23446.68,117233.4
+David,Williams,32,Admin-Florida,Inactive,2023-05-24,73049.93,-4694346065,Good,0,Junior,18262.4825,91312.41249999999
+David,Davis,30,Sales-Illinois,Pending,2024-06-26,64161.72,-6437490606,Excellent,1,Junior,16040.43,80202.15
+Charlie,Smith,40,Admin-Nevada,Pending,2020-11-19,72224.73,-2311127127,Average,0,Senior,18056.1825,90280.91249999999
+Bob,Johnson,30,HR-New York,Pending,2020-03-01,103580.45,-5246484493,Excellent,0,Junior,25895.1125,129475.5625
+Grace,Garcia,40,HR-Florida,Pending,2024-08-09,112589.11,-1163187327,Average,0,Senior,28147.2775,140736.3875
+Eva,Jones,30,Admin-Texas,Active,2021-01-13,51833.88,-771130620,Average,1,Junior,12958.47,64792.35
+Eva,Johnson,32,Sales-Illinois,Active,2023-05-06,66252.78,-1369572789,Excellent,1,Junior,16563.195,82815.975
+Frank,Johnson,25,DevOps-Florida,Active,2022-10-25,109229.68,-8335090253,Poor,1,Junior,27307.42,136537.09999999998
+Frank,Johnson,30,Finance-Florida,Inactive,2020-10-08,61465.05,-2573066247,Average,0,Junior,15366.2625,76831.3125
+Grace,Miller,25,HR-Florida,Active,2024-02-29,96993.74,-1323570712,Poor,0,Junior,24248.435,121242.175
+David,Johnson,25,Admin-Florida,Pending,2022-09-30,98150.39,-9848228500,Good,1,Junior,24537.5975,122687.9875
+David,Williams,40,Finance-Texas,Pending,2024-02-14,107703.0,-1688092549,Average,0,Senior,26925.75,134628.75
+Grace,Smith,32,DevOps-Illinois,Pending,2023-01-03,86766.14,-2130609068,Poor,1,Junior,21691.535,108457.675
+Alice,Davis,32,Cloud Tech-Florida,Inactive,2024-08-20,111443.69,-1309810795,Poor,1,Junior,27860.9225,139304.6125
+David,Brown,32,Sales-Florida,Pending,2020-03-21,89039.07,-4967379456,Good,0,Junior,22259.7675,111298.83750000001
+Alice,Johnson,30,HR-Florida,Inactive,2024-12-16,71318.79,-7278532425,Poor,0,Junior,17829.6975,89148.48749999999
+Heidi,Jones,30,Finance-California,Pending,2020-04-21,98296.71,-4250642075,Poor,0,Junior,24574.1775,122870.88750000001
+Heidi,Johnson,40,Cloud Tech-Nevada,Pending,2020-08-19,62584.0,-8362536666,Good,0,Senior,15646.0,78230.0
+Charlie,Jones,40,Finance-California,Inactive,2020-02-21,62521.5,-7767555627,Average,1,Senior,15630.375,78151.875
+David,Williams,40,Cloud Tech-California,Inactive,2023-11-17,95400.35,-3333939577,Poor,1,Senior,23850.0875,119250.4375
+Charlie,Jones,25,Cloud Tech-Texas,Pending,2022-07-09,94385.07,-6543627186,Poor,1,Junior,23596.2675,117981.33750000001
+Grace,Garcia,32,Sales-New York,Inactive,2023-02-01,76642.49,-4960335825,Poor,1,Junior,19160.6225,95803.1125
+Frank,Brown,32,DevOps-New York,Active,2024-11-14,60122.52,-8627036923,Excellent,1,Junior,15030.63,75153.15
+Alice,Smith,40,HR-California,Pending,2024-04-23,117267.63,-9269326572,Good,0,Senior,29316.9075,146584.5375
+Charlie,Jones,25,Admin-New York,Active,2023-06-29,85155.05639558233,-2759980110,Excellent,1,Junior,21288.764098895583,106443.82049447791
+Heidi,Jones,40,Sales-Texas,Pending,2024-12-12,84542.68,-5155322,Good,1,Senior,21135.67,105678.34999999999
+Heidi,Smith,40,Finance-Florida,Active,2023-05-16,92007.15,-4159597751,Average,1,Senior,23001.7875,115008.9375
+Eva,Brown,32,DevOps-Illinois,Active,2020-04-10,62938.8,-4418222617,Average,0,Junior,15734.7,78673.5
+Frank,Johnson,25,Admin-Texas,Pending,2023-03-29,108661.01,-9628874311,Poor,0,Junior,27165.2525,135826.26249999998
+Bob,Jones,25,Cloud Tech-Florida,Active,2020-11-26,97046.33,-7102676719,Good,0,Junior,24261.5825,121307.9125
+Charlie,Smith,40,DevOps-Illinois,Inactive,2020-03-14,56518.84,-9579927078,Average,0,Senior,14129.71,70648.54999999999
+Frank,Garcia,40,Cloud Tech-Florida,Pending,2020-05-12,70498.29,-5515122945,Good,1,Senior,17624.5725,88122.86249999999
+Eva,Garcia,35,Sales-Florida,Pending,2021-03-05,98708.06,-2135415969,Average,1,Senior,24677.015,123385.075
+Bob,Williams,32,DevOps-Nevada,Pending,2020-06-28,83856.41,-9962543847,Excellent,0,Junior,20964.1025,104820.51250000001
+Eva,Smith,40,Sales-California,Inactive,2022-12-12,90259.99,-752034475,Average,0,Senior,22564.9975,112824.9875
+Charlie,Williams,32,Sales-Florida,Pending,2024-02-02,94230.03,-5047158028,Excellent,1,Junior,23557.5075,117787.5375
+Charlie,Garcia,32,Admin-Nevada,Inactive,2021-01-31,50110.66,-904637659,Average,1,Junior,12527.665,62638.325000000004
+Bob,Brown,30,Sales-Florida,Inactive,2020-04-03,73365.46,-4655866524,Poor,0,Junior,18341.365,91706.82500000001
+David,Johnson,25,DevOps-New York,Pending,2021-07-30,67809.23,-4837441714,Excellent,0,Junior,16952.3075,84761.53749999999
+Eva,Smith,32,Sales-California,Active,2020-08-21,98008.51,-8102131250,Average,0,Junior,24502.1275,122510.6375
+Alice,Davis,30,Admin-California,Inactive,2023-10-09,83537.58,-2931100590,Poor,0,Junior,20884.395,104421.975
+Alice,Garcia,30,Finance-New York,Pending,2022-08-01,112444.08,-2975191022,Excellent,1,Junior,28111.02,140555.1
+Frank,Garcia,40,Finance-Nevada,Active,2024-09-06,86475.13,-1211063300,Poor,1,Senior,21618.7825,108093.9125
+Frank,Davis,32,Sales-Texas,Active,2023-03-28,97984.53,-6583737926,Good,1,Junior,24496.1325,122480.6625
+Frank,Miller,25,Admin-California,Active,2021-11-25,118853.31,-4907280122,Good,0,Junior,29713.3275,148566.6375
+Charlie,Garcia,32,Sales-Florida,Active,2023-05-03,58179.12,-4289311324,Excellent,0,Junior,14544.78,72723.90000000001
+Eva,Jones,35,DevOps-Texas,Inactive,2022-04-27,56075.84,-3269496842,Average,1,Senior,14018.96,70094.79999999999
+Frank,Brown,40,HR-New York,Pending,2021-09-11,62250.89,-6453804420,Excellent,1,Senior,15562.7225,77813.6125
+Alice,Smith,30,Cloud Tech-Florida,Pending,2020-02-21,105931.77,-175096169,Poor,1,Junior,26482.9425,132414.7125
+Charlie,Davis,30,HR-Florida,Pending,2024-11-24,86653.96,-1595919456,Average,1,Junior,21663.49,108317.45000000001
+Charlie,Jones,25,Sales-Nevada,Active,2021-02-24,100719.94,-5757475832,Good,0,Junior,25179.985,125899.925
+Bob,Davis,25,HR-Texas,Pending,2024-10-02,91600.13,-9205677566,Average,1,Junior,22900.0325,114500.1625
+Heidi,Smith,25,Cloud Tech-Illinois,Pending,2024-03-06,71873.66,-7722660255,Good,1,Junior,17968.415,89842.07500000001
+Eva,Williams,30,HR-New York,Active,2021-08-09,69365.47,-2650622922,Average,1,Junior,17341.3675,86706.8375
+Heidi,Smith,25,HR-New York,Active,2021-07-14,58012.23,-1067245306,Average,1,Junior,14503.0575,72515.2875
+Bob,Miller,30,Sales-California,Pending,2021-10-14,68973.65,-6248433796,Average,1,Junior,17243.4125,86217.0625
+Eva,Smith,32,Admin-New York,Active,2021-09-29,92928.4,-6627051156,Poor,1,Junior,23232.1,116160.5
+Heidi,Smith,25,Admin-Texas,Inactive,2023-10-15,53531.92,-9423873669,Poor,1,Junior,13382.98,66914.9
+Bob,Miller,40,Finance-New York,Pending,2023-05-05,112389.31,-4254969191,Excellent,0,Senior,28097.3275,140486.6375
+Heidi,Brown,32,HR-California,Inactive,2024-08-01,63870.3,-8455259709,Excellent,0,Junior,15967.575,79837.875
+Bob,Garcia,40,Sales-New York,Active,2024-07-22,106164.53,-7563353573,Good,0,Senior,26541.1325,132705.6625
+Bob,Smith,40,HR-Nevada,Pending,2023-12-25,103654.54,-8595325938,Poor,0,Senior,25913.635,129568.17499999999
+David,Miller,30,Sales-California,Inactive,2022-03-13,62834.72,-9337970580,Good,1,Junior,15708.68,78543.4
+Frank,Jones,35,Finance-Florida,Active,2020-05-13,83273.41,-6295187793,Excellent,0,Senior,20818.3525,104091.76250000001
+Heidi,Williams,30,HR-California,Pending,2023-03-22,58917.58,-1763425072,Good,0,Junior,14729.395,73646.975
+Bob,Williams,35,Sales-Nevada,Active,2024-06-10,71148.27,-3055978244,Excellent,1,Senior,17787.0675,88935.33750000001
+Grace,Smith,30,Sales-New York,Pending,2020-11-21,118172.42,-7598339913,Poor,1,Junior,29543.105,147715.525
+Frank,Brown,30,DevOps-Illinois,Inactive,2024-05-25,118614.37,-388436603,Average,0,Junior,29653.5925,148267.9625
+Frank,Brown,32,DevOps-New York,Active,2023-09-19,96872.36,-4324006156,Poor,0,Junior,24218.09,121090.45
+Heidi,Jones,25,Sales-Illinois,Inactive,2021-10-28,88856.14,-2768297513,Good,1,Junior,22214.035,111070.175
+Charlie,Smith,35,Finance-Texas,Pending,2020-08-10,97985.61,-7439742924,Good,0,Senior,24496.4025,122482.0125
+Grace,Williams,35,Finance-Nevada,Pending,2020-05-05,56337.31,-105875255,Poor,1,Senior,14084.3275,70421.6375
+Alice,Brown,30,DevOps-New York,Inactive,2022-12-24,70405.23,-8065625903,Poor,1,Junior,17601.3075,88006.53749999999
+Heidi,Smith,30,Admin-Nevada,Inactive,2021-09-05,89919.35,-5990802710,Excellent,1,Junior,22479.8375,112399.1875
+Eva,Davis,40,DevOps-California,Active,2023-04-08,50568.35,-2218231554,Good,1,Senior,12642.0875,63210.4375
+Grace,Brown,30,HR-Texas,Inactive,2023-01-29,85155.05639558233,-1651768085,Good,0,Junior,21288.764098895583,106443.82049447791
+Frank,Miller,25,HR-Texas,Active,2022-06-03,99155.53,-6281372142,Poor,1,Junior,24788.8825,123944.4125
+Frank,Davis,40,Finance-Florida,Inactive,2023-01-21,64785.13,-3080037002,Average,1,Senior,16196.2825,80981.41249999999
+Charlie,Garcia,30,Sales-Florida,Inactive,2024-09-16,79206.48,-3228556607,Good,0,Junior,19801.62,99008.09999999999
+Charlie,Brown,30,Cloud Tech-Texas,Pending,2020-02-02,60079.71,-4706810389,Average,1,Junior,15019.9275,75099.6375
+Grace,Williams,30,Cloud Tech-New York,Pending,2024-07-08,79109.88,-3397051957,Poor,0,Junior,19777.47,98887.35
+Grace,Johnson,32,Admin-Florida,Pending,2022-05-18,88643.5,-2632809447,Poor,0,Junior,22160.875,110804.375
+Frank,Davis,30,Admin-Florida,Pending,2020-01-16,90455.7,-5862394534,Excellent,0,Junior,22613.925,113069.625
+David,Garcia,32,HR-Florida,Pending,2023-03-26,75687.9,-4614707985,Good,1,Junior,18921.975,94609.875
+Heidi,Jones,35,Cloud Tech-Illinois,Inactive,2023-11-15,55604.42,-3210613393,Average,0,Senior,13901.105,69505.525
+Eva,Jones,40,Sales-Texas,Pending,2024-12-27,92704.94,-3945703942,Excellent,0,Senior,23176.235,115881.175
+Bob,Williams,32,Sales-California,Pending,2020-04-18,113250.97,-8040325375,Good,1,Junior,28312.7425,141563.7125
+Alice,Brown,40,Finance-Illinois,Inactive,2023-03-21,101367.02,-5769277893,Excellent,0,Senior,25341.755,126708.77500000001
+Eva,Smith,35,Admin-Texas,Pending,2023-05-08,102459.77,-3191009003,Poor,0,Senior,25614.9425,128074.71250000001
+Eva,Brown,25,DevOps-Florida,Pending,2020-12-12,90100.2,-476921052,Good,0,Junior,22525.05,112625.25
+Eva,Williams,32,Cloud Tech-California,Inactive,2020-06-17,58877.49,-3651460400,Excellent,0,Junior,14719.3725,73596.8625
+Eva,Jones,35,Admin-Illinois,Inactive,2021-07-17,85155.05639558233,-4247310719,Excellent,0,Senior,21288.764098895583,106443.82049447791
+Bob,Brown,32,Admin-Illinois,Pending,2020-11-05,96140.89,-1137984408,Average,1,Junior,24035.2225,120176.1125
+Charlie,Jones,35,DevOps-New York,Inactive,2021-01-05,105956.04,-7123166006,Excellent,0,Senior,26489.01,132445.05
+Frank,Davis,25,Admin-Illinois,Active,2024-09-11,84716.38,-6762090143,Good,0,Junior,21179.095,105895.475
+Grace,Garcia,30,DevOps-Florida,Pending,2023-07-29,61709.83,-7340433699,Good,1,Junior,15427.4575,77137.2875
+Frank,Smith,25,DevOps-California,Active,2020-04-17,61732.03,-9687304518,Average,1,Junior,15433.0075,77165.0375
+Eva,Davis,40,DevOps-Illinois,Active,2022-02-16,97845.7,-5778255881,Good,1,Senior,24461.425,122307.125
+Eva,Jones,30,Sales-Florida,Active,2021-08-14,114905.58,-5562965753,Poor,0,Junior,28726.395,143631.975
+Frank,Jones,32,DevOps-Texas,Active,2022-12-24,94619.69,-2786561941,Good,1,Junior,23654.9225,118274.6125
+Grace,Johnson,32,DevOps-California,Inactive,2021-07-07,68696.15,-5577820581,Good,0,Junior,17174.0375,85870.1875
+Grace,Johnson,40,DevOps-Nevada,Active,2024-02-12,97032.29,-9582923615,Excellent,0,Senior,24258.0725,121290.36249999999
+Frank,Davis,30,HR-Illinois,Active,2023-10-09,50593.33,-1880819047,Excellent,1,Junior,12648.3325,63241.662500000006
+Grace,Miller,25,Sales-Texas,Pending,2022-07-02,74606.15,-2357155867,Good,1,Junior,18651.5375,93257.6875
+Eva,Davis,30,Cloud Tech-Texas,Pending,2020-07-07,53981.73,-6395613722,Average,0,Junior,13495.4325,67477.1625
+David,Johnson,32,DevOps-Texas,Pending,2020-09-02,56047.05,-817214363,Excellent,1,Junior,14011.7625,70058.8125
+Grace,Jones,32,Admin-Texas,Pending,2021-01-12,67733.5,-3813000412,Average,0,Junior,16933.375,84666.875
+Bob,Williams,40,HR-Florida,Pending,2023-09-29,103891.64,-2114716559,Good,1,Senior,25972.91,129864.55
+Charlie,Davis,25,HR-Texas,Inactive,2022-03-06,73285.83,-9456534698,Good,1,Junior,18321.4575,91607.2875
+Eva,Jones,30,Finance-Texas,Inactive,2021-02-14,92721.13,-7990707549,Poor,1,Junior,23180.2825,115901.4125
+Heidi,Williams,25,Admin-Illinois,Inactive,2021-03-23,92977.64,-4768169956,Excellent,0,Junior,23244.41,116222.05
+Heidi,Williams,35,Cloud Tech-Texas,Active,2020-05-24,89994.12,-607174810,Good,1,Senior,22498.53,112492.65
+Heidi,Johnson,25,Finance-New York,Pending,2023-08-04,50060.73,-3176539704,Poor,0,Junior,12515.1825,62575.912500000006
+Grace,Davis,35,Admin-Nevada,Inactive,2022-03-12,90224.82,-4873961028,Excellent,0,Senior,22556.205,112781.02500000001
+Heidi,Brown,40,Finance-Florida,Pending,2024-05-18,106859.3,-871827495,Good,0,Senior,26714.825,133574.125
+David,Smith,25,Finance-Nevada,Inactive,2020-09-05,89707.07,-8049187273,Good,0,Junior,22426.7675,112133.83750000001
+Frank,Johnson,35,DevOps-California,Inactive,2020-04-23,94259.08,-2049561212,Excellent,1,Senior,23564.77,117823.85
+Bob,Johnson,35,Sales-California,Active,2024-09-18,82174.75,-7730626041,Excellent,0,Senior,20543.6875,102718.4375
+David,Brown,30,Sales-Texas,Inactive,2023-09-15,63370.22,-3597371121,Excellent,0,Junior,15842.555,79212.775
+Bob,Smith,35,Finance-Texas,Pending,2022-06-15,101472.69,-2990775607,Good,1,Senior,25368.1725,126840.8625
+David,Jones,25,DevOps-Illinois,Active,2022-09-28,77213.73,-5816704685,Good,0,Junior,19303.4325,96517.16249999999
+Eva,Miller,40,Sales-Florida,Active,2020-03-16,73749.96,-1114576831,Poor,1,Senior,18437.49,92187.45000000001
+Alice,Davis,40,Cloud Tech-New York,Pending,2023-09-28,86618.37,-1021923784,Average,0,Senior,21654.5925,108272.9625
+Charlie,Miller,32,Admin-Texas,Active,2024-02-15,59911.33,-8471296179,Excellent,1,Junior,14977.8325,74889.1625
+Heidi,Jones,32,Cloud Tech-New York,Pending,2023-08-21,59137.64,-3324260507,Good,0,Junior,14784.41,73922.05
+Alice,Garcia,35,Cloud Tech-Florida,Pending,2020-12-15,108474.65,-184980424,Good,1,Senior,27118.6625,135593.3125
+Bob,Johnson,25,Finance-Illinois,Pending,2021-03-27,54417.71,-3733777311,Excellent,0,Junior,13604.4275,68022.1375
+Frank,Smith,40,HR-Texas,Pending,2023-03-25,88211.94,-6881228216,Average,0,Senior,22052.985,110264.925
+David,Johnson,25,Sales-New York,Inactive,2020-05-09,58452.18,-8192365345,Excellent,1,Junior,14613.045,73065.225
+Grace,Williams,30,DevOps-California,Pending,2020-12-03,80706.28,-605603566,Average,1,Junior,20176.57,100882.85
+Alice,Johnson,30,Cloud Tech-Nevada,Pending,2022-02-09,85155.05639558233,-9327986238,Good,1,Junior,21288.764098895583,106443.82049447791
+Heidi,Johnson,25,Cloud Tech-Texas,Active,2020-07-01,99471.89,-8471690617,Average,1,Junior,24867.9725,124339.8625
+Eva,Jones,40,DevOps-Florida,Pending,2020-09-16,64431.22,-1205464753,Poor,0,Senior,16107.805,80539.025
+Heidi,Jones,40,Admin-New York,Pending,2023-11-17,52633.48,-8954787697,Good,0,Senior,13158.37,65791.85
+Heidi,Jones,32,Cloud Tech-Nevada,Inactive,2021-12-13,79315.01,-9992751757,Poor,1,Junior,19828.7525,99143.7625
+David,Miller,25,Sales-Texas,Pending,2022-01-11,110391.17,-8914444982,Excellent,0,Junior,27597.7925,137988.9625
+David,Williams,40,DevOps-Nevada,Active,2021-07-20,53714.83,-5539354357,Excellent,1,Senior,13428.7075,67143.5375
+Charlie,Garcia,40,Finance-New York,Active,2023-10-04,114587.11,-6449639242,Excellent,1,Senior,28646.7775,143233.8875
+Frank,Garcia,35,Admin-Florida,Inactive,2021-11-15,93177.35,-5885379820,Average,0,Senior,23294.3375,116471.6875
+Heidi,Jones,25,Cloud Tech-Nevada,Active,2023-01-05,62312.13,-4339527535,Good,0,Junior,15578.0325,77890.16249999999
+Heidi,Smith,32,Cloud Tech-Texas,Active,2024-01-17,81137.46,-7497852490,Excellent,0,Junior,20284.365,101421.82500000001
+Grace,Miller,30,DevOps-Nevada,Inactive,2021-04-16,104528.27,-4168601346,Excellent,0,Junior,26132.0675,130660.33750000001
+Bob,Brown,30,DevOps-Florida,Active,2022-02-08,112395.56,-7894896339,Good,0,Junior,28098.89,140494.45
+Heidi,Smith,25,Finance-New York,Active,2023-06-02,81849.36,-6791766511,Excellent,0,Junior,20462.34,102311.7
+Charlie,Davis,40,DevOps-New York,Pending,2022-01-04,118288.91,-2150014187,Poor,0,Senior,29572.2275,147861.1375
+Charlie,Davis,25,DevOps-Illinois,Active,2021-07-28,59555.1,-4216309000,Good,1,Junior,14888.775,74443.875
+Heidi,Smith,40,Admin-California,Active,2024-12-20,70661.31,-5944633398,Good,1,Senior,17665.3275,88326.6375
+Charlie,Jones,32,Sales-New York,Active,2022-04-23,109988.16,-9485320894,Good,1,Junior,27497.04,137485.2
+David,Brown,32,Finance-Florida,Inactive,2020-01-30,101101.24,-3263890218,Poor,1,Junior,25275.31,126376.55
+David,Brown,30,HR-Florida,Pending,2021-03-31,112427.58,-9471136336,Good,1,Junior,28106.895,140534.475
+Charlie,Miller,32,Cloud Tech-Florida,Active,2020-03-23,119389.15,-9223410345,Poor,0,Junior,29847.2875,149236.4375
+Alice,Brown,40,Sales-Florida,Inactive,2024-07-16,105861.23,-9967331166,Good,1,Senior,26465.3075,132326.5375
+Heidi,Davis,40,Admin-Texas,Pending,2024-03-22,50869.61,-7269608436,Average,1,Senior,12717.4025,63587.0125
+David,Williams,30,HR-California,Active,2023-08-19,85155.05639558233,-6855078966,Excellent,1,Junior,21288.764098895583,106443.82049447791
+Eva,Jones,30,DevOps-Florida,Pending,2024-03-10,90856.21,-9352196262,Average,1,Junior,22714.0525,113570.26250000001
+Heidi,Brown,30,DevOps-Florida,Active,2024-06-05,111008.63,-3556434368,Excellent,1,Junior,27752.1575,138760.7875
+Alice,Miller,25,Finance-Nevada,Inactive,2022-12-23,52289.99,-7093170694,Poor,1,Junior,13072.4975,65362.487499999996
+Eva,Davis,32,Sales-Illinois,Active,2024-06-01,97926.56,-5607676163,Average,1,Junior,24481.64,122408.2
+Frank,Williams,25,Sales-Nevada,Inactive,2024-12-23,53609.38,-5345472238,Good,0,Junior,13402.345,67011.72499999999
+Heidi,Johnson,32,Cloud Tech-California,Inactive,2020-12-24,95372.09,-8983065030,Excellent,0,Junior,23843.0225,119215.11249999999
+David,Johnson,30,HR-New York,Pending,2020-08-20,95432.69,-2198041846,Excellent,1,Junior,23858.1725,119290.8625
+David,Williams,30,HR-California,Inactive,2022-10-28,97615.87,-2426423641,Average,0,Junior,24403.9675,122019.8375
+Bob,Davis,35,HR-Florida,Inactive,2022-10-23,86867.78,-8131909247,Poor,0,Senior,21716.945,108584.725
+Eva,Miller,40,Sales-California,Pending,2023-11-20,106615.71,-7623039110,Average,0,Senior,26653.9275,133269.6375
+Bob,Williams,30,Finance-Texas,Active,2022-03-11,112856.21,-4281785227,Poor,0,Junior,28214.0525,141070.2625
+Bob,Jones,25,Admin-California,Active,2023-11-28,60356.78,-2305248087,Poor,1,Junior,15089.195,75445.975
+David,Jones,32,DevOps-Texas,Inactive,2022-05-03,117870.22,-622072238,Excellent,0,Junior,29467.555,147337.775
+Charlie,Johnson,40,HR-Florida,Inactive,2024-02-19,95127.91,-5947372131,Average,0,Senior,23781.9775,118909.88750000001
+Bob,Brown,25,Admin-Illinois,Pending,2021-11-18,78818.42,-9016204786,Average,0,Junior,19704.605,98523.025
+Frank,Miller,40,Sales-Nevada,Pending,2022-12-21,108933.55,-6886878598,Poor,1,Senior,27233.3875,136166.9375
+Eva,Johnson,32,Admin-California,Active,2024-06-04,68200.52,-6486287202,Average,1,Junior,17050.13,85250.65000000001
+Eva,Brown,25,Admin-California,Inactive,2022-07-22,116934.97,-1954196663,Good,1,Junior,29233.7425,146168.7125
+Charlie,Brown,32,HR-New York,Active,2024-09-14,99567.78,-5057303626,Good,1,Junior,24891.945,124459.725
+Charlie,Garcia,30,Admin-Texas,Active,2021-10-10,90216.76,-9246320373,Average,1,Junior,22554.19,112770.95
+Frank,Jones,30,Admin-Illinois,Pending,2020-03-12,96588.73,-7677537259,Average,1,Junior,24147.1825,120735.91249999999
+Charlie,Davis,35,Finance-Illinois,Active,2022-12-28,71109.18,-3214505765,Poor,1,Senior,17777.295,88886.47499999999
+Grace,Smith,40,Admin-Florida,Inactive,2020-11-15,50300.6,-1945887070,Good,0,Senior,12575.15,62875.75
+Frank,Davis,35,Finance-California,Pending,2023-09-27,60295.84,-5534820127,Good,0,Senior,15073.96,75369.79999999999
+Heidi,Smith,35,DevOps-Texas,Pending,2022-09-07,113012.21,-4008385075,Excellent,0,Senior,28253.0525,141265.2625
+Bob,Williams,35,Cloud Tech-Florida,Pending,2024-09-18,65425.54,-5975954507,Poor,1,Senior,16356.385,81781.925
+Frank,Jones,25,Sales-Nevada,Active,2023-04-09,86850.37,-9177680897,Excellent,1,Junior,21712.5925,108562.9625
+Eva,Brown,30,Cloud Tech-Texas,Pending,2024-10-05,81182.07,-1265742230,Good,1,Junior,20295.5175,101477.58750000001
+Bob,Miller,32,Finance-New York,Inactive,2021-10-12,92222.03,-9646300401,Poor,1,Junior,23055.5075,115277.5375
+Alice,Smith,35,Finance-New York,Pending,2024-10-14,79934.83,-3693626893,Average,1,Senior,19983.7075,99918.5375
+Alice,Davis,35,HR-California,Inactive,2022-07-01,111201.12,-3012047136,Poor,0,Senior,27800.28,139001.4
+Heidi,Brown,40,Finance-California,Active,2024-07-08,100960.05,-2711759573,Average,0,Senior,25240.0125,126200.0625
+Grace,Smith,30,Sales-Illinois,Active,2020-10-21,64544.87,-9885582983,Average,1,Junior,16136.2175,80681.08750000001
+Frank,Smith,25,Sales-Florida,Active,2020-01-14,78662.24,-9330674583,Poor,1,Junior,19665.56,98327.8
+Grace,Garcia,30,Sales-Florida,Pending,2023-03-09,102867.06,-7609441282,Average,1,Junior,25716.765,128583.825
+Charlie,Smith,40,HR-Illinois,Inactive,2020-03-27,107595.95,-3372188565,Excellent,1,Senior,26898.9875,134494.9375
+Eva,Miller,40,Sales-Nevada,Inactive,2021-04-04,85155.05639558233,-6954132970,Good,0,Senior,21288.764098895583,106443.82049447791
+Eva,Jones,35,DevOps-Nevada,Inactive,2020-09-11,95766.91,-5066626704,Average,1,Senior,23941.7275,119708.63750000001
+Grace,Miller,30,Finance-Nevada,Pending,2021-05-16,51990.98,-5143776935,Excellent,1,Junior,12997.745,64988.725000000006
+Heidi,Johnson,25,Sales-Nevada,Inactive,2023-04-05,83634.01,-6343925294,Average,1,Junior,20908.5025,104542.5125
+Eva,Brown,40,DevOps-Texas,Inactive,2022-11-15,85155.05639558233,-9611110285,Good,1,Senior,21288.764098895583,106443.82049447791
+Eva,Jones,30,Sales-Texas,Active,2021-10-16,82273.08,-7120072023,Excellent,0,Junior,20568.27,102841.35
+Frank,Garcia,30,Cloud Tech-California,Inactive,2022-05-09,94537.3,-5591024509,Good,1,Junior,23634.325,118171.625
+Alice,Jones,35,HR-Illinois,Pending,2020-06-06,85970.65,-9109032670,Good,1,Senior,21492.6625,107463.3125
+Charlie,Jones,25,Sales-New York,Pending,2021-10-22,111071.02,-4949819420,Excellent,0,Junior,27767.755,138838.775
+Eva,Davis,35,DevOps-Nevada,Pending,2022-01-12,56708.34,-7942817933,Excellent,0,Senior,14177.085,70885.42499999999
+Charlie,Jones,25,Admin-Illinois,Inactive,2022-02-02,104516.55,-652775843,Excellent,0,Junior,26129.1375,130645.6875
+Charlie,Garcia,25,Admin-New York,Pending,2021-03-28,108210.15,-6634533721,Poor,1,Junior,27052.5375,135262.6875
+Bob,Miller,40,Finance-Texas,Active,2024-08-03,85155.05639558233,-109121721,Excellent,1,Senior,21288.764098895583,106443.82049447791
+Frank,Jones,35,DevOps-California,Active,2024-07-31,80935.65,-1455937660,Excellent,0,Senior,20233.9125,101169.5625
+Frank,Williams,30,DevOps-California,Active,2024-03-04,107020.19,-8943705262,Excellent,0,Junior,26755.0475,133775.2375
+Charlie,Brown,30,HR-New York,Active,2020-09-23,118677.67,-5100462775,Excellent,0,Junior,29669.4175,148347.0875
+Bob,Jones,25,Cloud Tech-Florida,Inactive,2020-03-28,63744.57,-5725659201,Average,0,Junior,15936.1425,79680.7125
+Alice,Brown,40,Cloud Tech-California,Active,2020-05-15,85155.05639558233,-4617520237,Poor,0,Senior,21288.764098895583,106443.82049447791
+Bob,Williams,25,Sales-New York,Pending,2021-02-13,62934.73,-9743260054,Good,0,Junior,15733.6825,78668.4125
+Bob,Williams,30,DevOps-California,Pending,2021-12-13,74654.23,-9550178331,Excellent,1,Junior,18663.5575,93317.78749999999
+David,Brown,32,Sales-Texas,Active,2024-08-05,85155.05639558233,-5848689992,Average,1,Junior,21288.764098895583,106443.82049447791
+David,Smith,30,HR-New York,Pending,2020-01-09,118150.59,-6079848703,Average,1,Junior,29537.6475,147688.2375
+David,Johnson,32,DevOps-Florida,Inactive,2023-11-30,91256.64,-5069176798,Average,0,Junior,22814.16,114070.8
+Bob,Davis,30,HR-Florida,Inactive,2021-03-14,85997.57,-3593744038,Good,0,Junior,21499.3925,107496.96250000001
+Frank,Smith,25,Finance-Texas,Pending,2020-10-05,84707.12,-4640830372,Excellent,0,Junior,21176.78,105883.9
+Eva,Smith,32,DevOps-Texas,Active,2021-11-02,84559.9,-6060148859,Poor,0,Junior,21139.975,105699.875
+Heidi,Miller,32,DevOps-California,Pending,2024-09-18,81076.91,-8490793883,Poor,0,Junior,20269.2275,101346.13750000001
+Eva,Davis,40,Admin-Texas,Inactive,2023-10-22,85155.05639558233,-1368528305,Average,0,Senior,21288.764098895583,106443.82049447791
+Heidi,Davis,25,Finance-Florida,Pending,2023-09-10,97356.31,-1537012423,Good,1,Junior,24339.0775,121695.3875
+Grace,Smith,40,DevOps-Illinois,Active,2024-02-27,114770.32,-4626325143,Good,1,Senior,28692.58,143462.90000000002
+Bob,Jones,35,Admin-California,Active,2023-05-03,109082.07,-8811210313,Good,0,Senior,27270.5175,136352.58750000002
+David,Miller,40,DevOps-Florida,Inactive,2024-04-15,99944.57,-2175188780,Poor,1,Senior,24986.1425,124930.71250000001
+Eva,Miller,40,HR-Florida,Pending,2023-05-20,116509.72,-7941515262,Average,0,Senior,29127.43,145637.15
+Eva,Williams,30,Finance-Texas,Active,2021-05-28,84253.9,-8409112251,Excellent,1,Junior,21063.475,105317.375
+Charlie,Garcia,25,Cloud Tech-Nevada,Active,2024-08-27,54776.01,-8837505660,Poor,0,Junior,13694.0025,68470.0125
+Charlie,Davis,40,Sales-Nevada,Inactive,2020-11-08,71192.68,-8632397912,Average,0,Senior,17798.17,88990.84999999999
+Bob,Smith,32,Finance-Florida,Active,2021-08-24,96346.53,-7876553006,Average,1,Junior,24086.6325,120433.1625
+Eva,Williams,32,HR-Illinois,Pending,2020-02-06,116680.63,-3095055604,Excellent,1,Junior,29170.1575,145850.7875
+Grace,Brown,25,Finance-Florida,Inactive,2024-10-12,76343.56,-7121988191,Excellent,0,Junior,19085.89,95429.45
+Alice,Johnson,30,Sales-Nevada,Inactive,2024-12-16,99424.14,-7788519052,Excellent,0,Junior,24856.035,124280.175
+Charlie,Garcia,35,DevOps-Florida,Inactive,2024-04-13,57656.74,-4864010423,Good,1,Senior,14414.185,72070.925
+Heidi,Garcia,40,Sales-New York,Pending,2020-04-24,77396.94,-6245618516,Excellent,1,Senior,19349.235,96746.175
+Grace,Garcia,32,DevOps-California,Inactive,2021-10-18,54299.68,-4460045211,Average,0,Junior,13574.92,67874.6
+Charlie,Miller,35,HR-Nevada,Pending,2020-02-25,103563.58,-8991511454,Excellent,1,Senior,25890.895,129454.475
+Grace,Brown,25,Finance-California,Inactive,2022-04-23,74588.85,-1293913043,Average,0,Junior,18647.2125,93236.0625
+David,Garcia,30,DevOps-California,Pending,2020-06-22,113727.23,-8818984840,Poor,0,Junior,28431.8075,142159.0375
+Eva,Brown,25,HR-New York,Active,2023-01-07,72828.18,-6046154020,Good,0,Junior,18207.045,91035.22499999999
+Grace,Jones,32,Sales-Florida,Inactive,2020-02-11,98717.09,-1901707567,Poor,0,Junior,24679.2725,123396.36249999999
+Frank,Garcia,40,Sales-Florida,Inactive,2023-03-18,56840.8,-1429831521,Poor,1,Senior,14210.2,71051.0
+David,Johnson,35,Finance-Illinois,Pending,2021-11-26,61663.91,-9107322835,Average,1,Senior,15415.9775,77079.88750000001
+Grace,Brown,30,Finance-Nevada,Active,2024-09-17,109523.4,-849378305,Poor,1,Junior,27380.85,136904.25
+Eva,Brown,25,HR-Illinois,Inactive,2024-07-05,65812.02,-3963845268,Average,1,Junior,16453.005,82265.02500000001
+Bob,Johnson,32,Cloud Tech-Illinois,Inactive,2021-07-13,54708.88,-6944391648,Excellent,1,Junior,13677.22,68386.09999999999
+Heidi,Garcia,40,Admin-California,Active,2023-08-27,107661.73,-7016934291,Excellent,1,Senior,26915.4325,134577.1625
+Eva,Johnson,40,DevOps-Illinois,Inactive,2021-02-13,79002.0,-9132033015,Average,1,Senior,19750.5,98752.5
+Heidi,Brown,32,Admin-Texas,Pending,2023-12-11,86135.69,-2341903105,Excellent,0,Junior,21533.9225,107669.6125
+Heidi,Johnson,30,DevOps-Nevada,Inactive,2021-07-02,115601.4,-1537221555,Good,1,Junior,28900.35,144501.75
+Grace,Brown,32,DevOps-Nevada,Active,2022-12-05,64045.36,-6847323652,Poor,1,Junior,16011.34,80056.7
+David,Brown,30,DevOps-Nevada,Inactive,2024-09-24,80477.21,-3774604066,Good,0,Junior,20119.3025,100596.51250000001
+Bob,Jones,30,Finance-California,Inactive,2023-08-16,61240.9,-2007843613,Poor,1,Junior,15310.225,76551.125
+David,Smith,40,Admin-Texas,Active,2021-01-28,51939.29,-2442607818,Excellent,1,Senior,12984.8225,64924.1125
+Eva,Brown,40,Finance-Illinois,Inactive,2022-05-14,95284.54,-7543734763,Good,0,Senior,23821.135,119105.67499999999
+Charlie,Garcia,35,Admin-Texas,Inactive,2024-06-05,106247.67,-2737203762,Excellent,1,Senior,26561.9175,132809.5875
+Charlie,Williams,25,DevOps-Florida,Active,2020-04-23,110170.88,-8821458413,Poor,1,Junior,27542.72,137713.6
+Charlie,Miller,25,HR-Nevada,Pending,2024-06-10,52615.44,-8460191343,Average,1,Junior,13153.86,65769.3
+Eva,Davis,30,DevOps-Illinois,Inactive,2020-04-18,82547.26,-3899827801,Average,0,Junior,20636.815,103184.075
+Bob,Smith,35,Finance-Illinois,Pending,2020-06-29,63049.22,-586950731,Good,1,Senior,15762.305,78811.525
+Frank,Smith,35,HR-California,Pending,2023-02-15,115229.12,-1464493698,Excellent,1,Senior,28807.28,144036.4
+Grace,Smith,25,DevOps-Illinois,Pending,2023-06-15,60687.63,-9516793349,Excellent,0,Junior,15171.9075,75859.53749999999
+Frank,Jones,30,Finance-Illinois,Inactive,2022-03-19,67492.73,-5573857367,Good,1,Junior,16873.1825,84365.91249999999
+Grace,Brown,32,HR-Illinois,Inactive,2023-10-25,77821.79,-119236036,Average,0,Junior,19455.4475,97277.23749999999
+Charlie,Jones,35,DevOps-Texas,Active,2022-07-14,69146.95,-6811872332,Poor,0,Senior,17286.7375,86433.6875
+Grace,Brown,35,Admin-Nevada,Inactive,2022-03-12,90224.82,-5104096148,Good,1,Senior,22556.205,112781.02500000001
+David,Garcia,32,Finance-Illinois,Pending,2024-06-11,62603.98,-7315391148,Poor,0,Junior,15650.995,78254.975
+Bob,Jones,35,Sales-Nevada,Active,2024-06-10,71148.27,-8307482072,Average,0,Senior,17787.0675,88935.33750000001
+David,Jones,40,Admin-California,Inactive,2022-09-21,52031.74,-6511893939,Excellent,1,Senior,13007.935,65039.674999999996
+Grace,Miller,35,DevOps-Florida,Inactive,2023-04-15,85155.05639558233,-6557820189,Average,0,Senior,21288.764098895583,106443.82049447791
+Eva,Williams,32,HR-Illinois,Pending,2020-02-06,116680.63,-4322302332,Good,0,Junior,29170.1575,145850.7875
+Grace,Jones,30,Finance-Nevada,Pending,2021-05-16,51990.98,-2470739200,Excellent,1,Junior,12997.745,64988.725000000006
+David,Miller,30,HR-California,Active,2023-08-19,85155.05639558233,-3546212759,Good,1,Junior,21288.764098895583,106443.82049447791
+David,Johnson,30,Cloud Tech-Texas,Inactive,2021-11-07,100215.06,-2508261122,Good,1,Junior,25053.765,125268.825
+Charlie,Williams,40,Finance-New York,Active,2023-10-04,114587.11,-1261632487,Average,0,Senior,28646.7775,143233.8875
+Alice,Garcia,30,HR-Florida,Inactive,2024-12-16,71318.79,-8995729892,Good,1,Junior,17829.6975,89148.48749999999
+Heidi,Jones,30,DevOps-Illinois,Pending,2021-02-22,77764.24,-7629745492,Average,0,Junior,19441.06,97205.3
